@@ -1,7 +1,48 @@
 # Halora Reels
 
-Turns raw Spanish clips into finished Instagram Reels for [Halora](https://app.halora.app), and makes Reels from Halora screens
-alone. The work is done by asking Claude Code in this folder.
+Makes the Instagram Reels for [Halora](https://app.halora.app), a SaaS for photographers. A raw clip in Spanish goes in, a finished
+Reel comes out, always in the same style.
+
+## Why I created this project
+
+I run Halora on my own, and I want to show photographers what it does with short videos on Instagram. I was editing them by hand in
+CapCut: cutting the pauses, adding the captions, placing the Halora screens.
+
+I wanted to:
+
+- **Send a raw video and get the final one back**, without editing each one by hand.
+- **Keep my own way of editing.** The style was learned from two Reels I made myself, and it is saved here, so every new video follows it.
+- **Show the real experience of using Halora** while the presenter talks: my video and my app mixed together.
+- **Have a project that learns.** When I correct something, it is written down and applies to the next videos.
+- **Work from any computer**, with the same style and the same memory.
+
+## What it makes
+
+- **Reels from a clip:** the pauses are cut, the words appear as captions, and animated Halora screens follow what is being said.
+- **Reels without a clip:** the Halora screens tell the story alone, for example to present a new feature.
+
+Everything on screen is in Spanish. Halora screens copy the real app, with invented names, and numbers are checked in the app first.
+
+| Reel | About |
+|---|---|
+| `maquetador` | The album designer |
+| `galerias` | Selection galleries and delivery galleries |
+| `marca` | Delivery galleries that match the photographer's brand |
+| `inicio` | The new Halora home and its widgets (no clip) |
+| `control-horario` | Time control for the team (no clip) |
+
+## How it works
+
+I ask Claude Code in this folder, in my own words: "edit the new video", or "in galerias, change the first phrase to...".
+Earlier versions are never replaced: a change makes `-v2`, `-v3` and so on.
+
+| Tool | Job |
+|---|---|
+| Whisper | Listens to the clip and finds the words and pauses |
+| HyperFrames | Animates the Halora screens |
+| Remotion | Puts the Reel together |
+| Impeccable | Guides layout and text |
+| Taste | The final faceting: looks for what could be better before delivery |
 
 ## On a new computer
 
