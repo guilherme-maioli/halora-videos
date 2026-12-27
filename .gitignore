@@ -1,0 +1,36 @@
+# Private or heavy: clips, client photos and finished videos stay on the computer
+raw/**
+!raw/**/
+!raw/**/.gitkeep
+output/**
+!output/.gitkeep
+work/photos/
+work/*/public/
+work/*/qa/
+screens/assets/demo/
+screens/tall/assets/demo/
+*.mp4
+*.mov
+*.MP4
+*.MOV
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.wav
+
+# Made again by the scripts
+node_modules/
+__pycache__/
+.hyperframes/
+renders/
+/process.html
+work/editor.log
+work/*/draft-edit.json
+
+# Downloaded by scripts/setup.sh
+.agents/
+
+# Secrets and personal settings
+.env*
+.claude/settings.local.json

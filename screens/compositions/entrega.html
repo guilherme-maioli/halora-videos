@@ -1,0 +1,67 @@
+<template>
+<style>/* Look of the Halora app, read from app.halora.app on 2026-12-26 */
+@font-face { font-family: "Lora"; font-weight: 600; src: url("assets/fonts/lora-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lora"; font-weight: 700; src: url("assets/fonts/lora-latin-700-normal.woff2") format("woff2"); }
+#root { position: absolute; inset: 0; background: #f7f5f3; font-family: "Inter", sans-serif; color: #1a1a1a; font-size: 24px; overflow: hidden; }
+#root * { box-sizing: border-box; margin: 0; }
+.serif { font-family: "Lora", serif; font-weight: 700; letter-spacing: -0.01em; }
+.abs { position: absolute; }
+.muted { color: #6b6661; }
+.line { border: 2px solid rgba(153,128,102,.4); border-radius: 10px; }
+.pill { display: inline-flex; align-items: center; height: 46px; padding: 0 20px; border-radius: 99px; border: 2px solid rgba(153,128,102,.4); font-size: 21px; white-space: nowrap; }
+.btn { display: flex; align-items: center; justify-content: center; border-radius: 10px; background: #d6ccc2; font-weight: 500; }
+.on { background: #d6ccc2; border-color: #d6ccc2; }
+.label { font-family: "Lora", serif; font-weight: 600; font-size: 19px; letter-spacing: .04em; color: #666; }
+.photo { position: absolute; background-size: cover; background-position: center; overflow: hidden; }
+.cursor { position: absolute; left: 0; top: 0; width: 44px; height: 44px; z-index: 50; }
+.ph-p1 { background-image: url("assets/demo/galerias/p1.jpg"); background-position: 50% 50%; }
+.ph-p2 { background-image: url("assets/demo/galerias/p2.jpg"); background-position: 50% 20%; }
+.ph-p3 { background-image: url("assets/demo/galerias/p3.jpg"); background-position: 50% 25%; }
+.ph-p4 { background-image: url("assets/demo/galerias/p4.jpg"); background-position: 50% 20%; }
+.ph-p5 { background-image: url("assets/demo/galerias/p5.jpg"); background-position: 50% 55%; }
+.ph-p6 { background-image: url("assets/demo/galerias/p6.jpg"); background-position: 50% 50%; }
+.ph-p7 { background-image: url("assets/demo/galerias/p7.jpg"); background-position: 50% 40%; }
+.ph-p8 { background-image: url("assets/demo/galerias/p8.jpg"); background-position: 50% 35%; }
+.ph-p9 { background-image: url("assets/demo/galerias/p9.jpg"); background-position: 50% 30%; }
+</style>
+<div id="root" data-composition-id="entrega" data-start="0" data-duration="6.9" data-width="940" data-height="590">
+<div id="entrega-cam" class="abs" style="inset:0"><!-- duration: 6.9 -->
+<!-- photos: galerias -->
+<div id="ent-page" class="abs" style="left:0;top:0;width:940px;height:1500px;background:#faf9f5">
+  <div class="abs" style="left:0;top:0;width:940px;height:590px;overflow:hidden"><i id="ent-cov" class="photo ph-p3" style="inset:0;background-position:50% 21%"></i></div>
+  <div class="abs" style="left:0;top:0;width:940px;height:590px;background:linear-gradient(rgba(30,22,16,.05) 40%,rgba(30,22,16,.66))"></div>
+  <div class="abs btn" style="right:28px;top:26px;width:262px;height:60px;border-radius:99px;font-size:24px"><svg viewBox="0 0 24 24" style="width:26px;height:26px;margin-right:10px"><path d="M12 4v11M7.500 11l4.500 4.500 4.500-4.500M5 19.500h14" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Descargar todo</div>
+  <span class="abs" style="left:0;top:368px;width:940px;text-align:center;font-size:20px;letter-spacing:.06em;color:#fff">DICIEMBRE DE 2026</span>
+  <h2 class="abs serif" style="left:0;top:394px;width:940px;text-align:center;font-size:62px;color:#fff">Esperando a Vega</h2>
+  <div id="ent-ver" class="abs btn" style="left:252px;top:494px;width:200px;height:62px;border-radius:99px">Ver galería</div>
+  <div class="abs btn" style="left:472px;top:494px;width:216px;height:62px;border-radius:99px">Ver slideshow</div>
+  <div class="abs" style="left:0;top:590px;width:940px;height:100px;background:#faf9f5;z-index:2"></div>
+  <b class="abs serif" style="left:24px;z-index:3;top:618px;font-size:38px">Fotos</b>
+  <div id="ent-dl" class="abs btn" style="z-index:3;right:20px;top:610px;width:290px;height:66px;border-radius:99px;font-size:26px"><span id="ent-d1" style="display:flex;align-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;margin-right:10px"><path d="M12 4v11M7.500 11l4.500 4.500 4.500-4.500M5 19.500h14" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Descargar todo</span><span id="ent-d2" class="abs" style="left:0;width:290px;text-align:center">Preparando…</span></div>
+  <div id="ent-grid" class="abs" style="left:0;top:698px;width:940px;height:680px"><div class="abs ent-g" style="left:20px;top:0px;width:219px;height:328px"><i class="photo ph-p6" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:247px;top:0px;width:219px;height:328px"><i class="photo ph-p8" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:474px;top:0px;width:219px;height:328px"><i class="photo ph-p4" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:701px;top:0px;width:219px;height:328px"><i class="photo ph-p1" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:20px;top:336px;width:219px;height:328px"><i class="photo ph-p7" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:247px;top:336px;width:219px;height:328px"><i class="photo ph-p2" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:474px;top:336px;width:219px;height:328px"><i class="photo ph-p9" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:701px;top:336px;width:219px;height:328px"><i class="photo ph-p5" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div></div>
+</div>
+<svg id="entrega-cur" class="cursor" viewBox="0 0 24 24"><path d="M5 2l14 13-6.4.6 3.6 6.6-3 1.5-3.5-6.7L5 21z" fill="#111" stroke="#fff" stroke-width="1.5"/></svg></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+const cur = "#entrega-cur"; let cx = 0, cy = 0;
+const place = (x, y) => { cx = x; cy = y; tl.set(cur, { x, y }, 0); };
+const move = (x, y, at, d = 0.4) => { tl.fromTo(cur, { x: cx, y: cy }, { x, y, duration: d, ease: "power2.inOut", immediateRender: false }, at - d); cx = x; cy = y; };
+const click = (at, target) => { tl.fromTo(cur, { scale: 1 }, { scale: 0.8, duration: 0.08, yoyo: true, repeat: 1, transformOrigin: "0 0", immediateRender: false }, at); if (target) tl.fromTo(target, { scale: 1 }, { scale: 0.96, duration: 0.09, yoyo: true, repeat: 1, immediateRender: false }, at); };
+const show = (t, at, d = 0.28, y = 14) => tl.fromTo(t, { opacity: 0, y }, { opacity: 1, y: 0, duration: d, ease: "power3.out" }, at);
+const hide = (t, at, d = 0.2) => tl.fromTo(t, { opacity: 1 }, { opacity: 0, duration: d, immediateRender: false }, at);
+
+place(760, 300);
+gsap.set("#ent-d2", { opacity: 0 });
+tl.fromTo("#ent-cov", { scale: 1.1 }, { scale: 1, transformOrigin: "50% 35%", duration: 3.6, ease: "none" }, 0);
+move(420, 530, 2.36, 0.6); click(2.42, "#ent-ver");
+tl.fromTo("#ent-page", { y: 0 }, { y: -590, duration: 0.65, ease: "power3.inOut" }, 2.5);
+move(884, 62, 4.92, 0.5); click(4.98, "#ent-dl");
+hide("#ent-d1", 5.04, 0.1);
+tl.fromTo("#ent-d2", { opacity: 0 }, { opacity: 1, duration: 0.12, immediateRender: false }, 5.12);
+tl.fromTo("#ent-grid", { y: 0 }, { y: -180, duration: 2.9, ease: "sine.inOut" }, 3.45);
+
+
+window.__timelines["entrega"] = tl;
+</script>
+</template>

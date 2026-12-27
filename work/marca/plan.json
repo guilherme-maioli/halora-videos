@@ -1,0 +1,180 @@
+{
+ "colors": {
+  "caption": "#58412f",
+  "phrase": "#fff3b0"
+ },
+ "captionFix": {
+  "WeTransfer.": ""
+ },
+ "segments": [
+  {
+   "from": 0.66,
+   "to": 3.29,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "punch": {
+    "at": 2.3,
+    "scale": 1.13,
+    "len": 1.0
+   }
+  },
+  {
+   "from": 8.92,
+   "to": 12.38,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "from": 12.38,
+   "to": 15.66,
+   "zoom": [
+    1.05,
+    1.08
+   ],
+   "punch": {
+    "at": 14.9,
+    "scale": 1.13,
+    "len": 1
+   }
+  },
+  {
+   "from": 16.49,
+   "to": 20.2,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "punch": {
+    "at": 19.1,
+    "scale": 1.13,
+    "len": 1.2
+   }
+  },
+  {
+   "from": 20.95,
+   "to": 24.14,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "from": 25.24,
+   "to": 33.32,
+   "zoom": [
+    1.03,
+    1.07
+   ],
+   "lift": true
+  },
+  {
+   "from": 34.22,
+   "to": 37.5,
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "from": 38.44,
+   "to": 40.78,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0.74,
+   "to": 3.29,
+   "entry": "type",
+   "lines": [
+    "tus fotos merecen",
+    "_más que un *enlace*_"
+   ]
+  },
+  {
+   "from": 9.7,
+   "to": 15.66,
+   "size": 78,
+   "lines": [
+    {
+     "text": "algo *práctico*",
+     "at": 9.7
+    },
+    {
+     "text": "*fácil* de descargar",
+     "at": 12.55
+    },
+    {
+     "text": "_y además *bonito*_",
+     "at": 14.54
+    }
+   ]
+  },
+  {
+   "from": 16.9,
+   "to": 20.2,
+   "size": 78,
+   "lines": [
+    {
+     "text": "¿cuidas cada *detalle*",
+     "at": 16.9
+    },
+    {
+     "text": "_menos el último?_",
+     "at": 18.98
+    }
+   ]
+  },
+  {
+   "from": 21.1,
+   "to": 24.14,
+   "lines": [
+    {
+     "text": "cómo *entregas*",
+     "at": 21.1
+    },
+    {
+     "text": "_habla de tu marca_",
+     "at": 22.8
+    }
+   ]
+  },
+  {
+   "from": 34.78,
+   "to": 37.5,
+   "size": 78,
+   "lines": [
+    {
+     "text": "la *experiencia* sigue",
+     "at": 34.78
+    },
+    {
+     "text": "_tras la sesión_",
+     "at": 36.4
+    }
+   ]
+  },
+  {
+   "from": 38.8,
+   "to": 40.78,
+   "lines": [
+    "¿cómo *entregas*",
+    "_tus fotos?_"
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "from": 25.5,
+   "to": 33.32,
+   "file": "diseno.mp4"
+  }
+ ]
+}

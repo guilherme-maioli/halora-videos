@@ -1,0 +1,60 @@
+{
+ "maquetador": {
+  "session": 5,
+  "photos": {
+   "s1a": 2,
+   "s1b": 5,
+   "s1c": 8,
+   "s2a": 14,
+   "s2b": 10,
+   "s2c": 12,
+   "s3a": 18,
+   "s3b": 15,
+   "s3old": 16,
+   "s3new": 17,
+   "s4a": 19,
+   "s4b": 20,
+   "s5a": 1,
+   "s5b": 4,
+   "g1": 11,
+   "g2": 7,
+   "cover": 9,
+   "detail": 6,
+   "strip1": 13,
+   "strip2": 3
+  }
+ },
+ "galerias": {
+  "session": 4,
+  "photos": {
+   "p1": 1,
+   "p2": 2,
+   "p3": 3,
+   "p4": 4,
+   "p5": 5,
+   "p6": 6,
+   "p7": 7,
+   "p8": 8,
+   "p9": 9
+  }
+ },
+ "marca": {
+  "session": 2,
+  "photos": {
+   "p1": 1,
+   "p2": 2,
+   "p3": 3,
+   "p4": 4,
+   "p5": 5,
+   "p6": 6,
+   "p8": 8
+  }
+ },
+ "inicio": {
+  "session": 3,
+  "photos": {
+   "album": 1,
+   "pedido": 12
+  }
+ }
+}

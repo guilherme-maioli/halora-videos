@@ -1,0 +1,767 @@
+{
+ "frames": 899,
+ "colors": {
+  "caption": "#58412f",
+  "phrase": "#fff3b0"
+ },
+ "segments": [
+  {
+   "src": 20,
+   "at": 0,
+   "len": 79,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "lift": false,
+   "punch": {
+    "at": 49,
+    "scale": 1.13,
+    "len": 30
+   }
+  },
+  {
+   "src": 268,
+   "at": 79,
+   "len": 103,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "lift": false,
+   "punch": null
+  },
+  {
+   "src": 371,
+   "at": 182,
+   "len": 99,
+   "zoom": [
+    1.05,
+    1.08
+   ],
+   "lift": false,
+   "punch": {
+    "at": 258,
+    "scale": 1.13,
+    "len": 30
+   }
+  },
+  {
+   "src": 495,
+   "at": 281,
+   "len": 111,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "lift": false,
+   "punch": {
+    "at": 359,
+    "scale": 1.13,
+    "len": 36
+   }
+  },
+  {
+   "src": 628,
+   "at": 392,
+   "len": 96,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "lift": false,
+   "punch": null
+  },
+  {
+   "src": 757,
+   "at": 488,
+   "len": 243,
+   "zoom": [
+    1.03,
+    1.07
+   ],
+   "lift": true,
+   "punch": null
+  },
+  {
+   "src": 1027,
+   "at": 731,
+   "len": 98,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "lift": false,
+   "punch": null
+  },
+  {
+   "src": 1153,
+   "at": 829,
+   "len": 70,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "lift": false,
+   "punch": null
+  }
+ ],
+ "captions": [
+  {
+   "t": "tus",
+   "from": 2,
+   "to": 14
+  },
+  {
+   "t": "fotos",
+   "from": 14,
+   "to": 21
+  },
+  {
+   "t": "merecen",
+   "from": 21,
+   "to": 32
+  },
+  {
+   "t": "algo",
+   "from": 32,
+   "to": 38
+  },
+  {
+   "t": "más",
+   "from": 38,
+   "to": 44
+  },
+  {
+   "t": "que",
+   "from": 44,
+   "to": 48
+  },
+  {
+   "t": "un",
+   "from": 48,
+   "to": 51
+  },
+  {
+   "t": "enlace",
+   "from": 51,
+   "to": 57
+  },
+  {
+   "t": "de",
+   "from": 57,
+   "to": 60
+  },
+  {
+   "t": "descarga",
+   "from": 60,
+   "to": 82
+  },
+  {
+   "t": "así",
+   "from": 82,
+   "to": 94
+  },
+  {
+   "t": "que",
+   "from": 94,
+   "to": 97
+  },
+  {
+   "t": "yo",
+   "from": 97,
+   "to": 100
+  },
+  {
+   "t": "quería",
+   "from": 100,
+   "to": 106
+  },
+  {
+   "t": "algo",
+   "from": 106,
+   "to": 113
+  },
+  {
+   "t": "práctico",
+   "from": 113,
+   "to": 131
+  },
+  {
+   "t": "poder",
+   "from": 131,
+   "to": 136
+  },
+  {
+   "t": "poner",
+   "from": 136,
+   "to": 143
+  },
+  {
+   "t": "un",
+   "from": 143,
+   "to": 148
+  },
+  {
+   "t": "email",
+   "from": 148,
+   "to": 160
+  },
+  {
+   "t": "subir",
+   "from": 160,
+   "to": 166
+  },
+  {
+   "t": "las",
+   "from": 166,
+   "to": 171
+  },
+  {
+   "t": "fotos",
+   "from": 171,
+   "to": 184
+  },
+  {
+   "t": "que",
+   "from": 184,
+   "to": 187
+  },
+  {
+   "t": "sea",
+   "from": 187,
+   "to": 190
+  },
+  {
+   "t": "fácil",
+   "from": 190,
+   "to": 197
+  },
+  {
+   "t": "para",
+   "from": 197,
+   "to": 203
+  },
+  {
+   "t": "el",
+   "from": 203,
+   "to": 206
+  },
+  {
+   "t": "cliente",
+   "from": 206,
+   "to": 216
+  },
+  {
+   "t": "para",
+   "from": 216,
+   "to": 220
+  },
+  {
+   "t": "que",
+   "from": 220,
+   "to": 223
+  },
+  {
+   "t": "se",
+   "from": 223,
+   "to": 226
+  },
+  {
+   "t": "la",
+   "from": 226,
+   "to": 229
+  },
+  {
+   "t": "pueda",
+   "from": 229,
+   "to": 235
+  },
+  {
+   "t": "descargar",
+   "from": 235,
+   "to": 247
+  },
+  {
+   "t": "y",
+   "from": 247,
+   "to": 252
+  },
+  {
+   "t": "además",
+   "from": 252,
+   "to": 262
+  },
+  {
+   "t": "bonito",
+   "from": 262,
+   "to": 282
+  },
+  {
+   "t": "¿de",
+   "from": 282,
+   "to": 290
+  },
+  {
+   "t": "qué",
+   "from": 290,
+   "to": 293
+  },
+  {
+   "t": "sirve",
+   "from": 293,
+   "to": 301
+  },
+  {
+   "t": "cuidar",
+   "from": 301,
+   "to": 311
+  },
+  {
+   "t": "cada",
+   "from": 311,
+   "to": 316
+  },
+  {
+   "t": "detalle",
+   "from": 316,
+   "to": 325
+  },
+  {
+   "t": "en",
+   "from": 325,
+   "to": 328
+  },
+  {
+   "t": "el",
+   "from": 328,
+   "to": 331
+  },
+  {
+   "t": "estudio",
+   "from": 331,
+   "to": 340
+  },
+  {
+   "t": "si",
+   "from": 340,
+   "to": 355
+  },
+  {
+   "t": "estamos",
+   "from": 355,
+   "to": 363
+  },
+  {
+   "t": "descuidando",
+   "from": 363,
+   "to": 376
+  },
+  {
+   "t": "el",
+   "from": 376,
+   "to": 379
+  },
+  {
+   "t": "último?",
+   "from": 379,
+   "to": 395
+  },
+  {
+   "t": "la",
+   "from": 395,
+   "to": 407
+  },
+  {
+   "t": "forma",
+   "from": 407,
+   "to": 413
+  },
+  {
+   "t": "en",
+   "from": 413,
+   "to": 416
+  },
+  {
+   "t": "la",
+   "from": 416,
+   "to": 419
+  },
+  {
+   "t": "que",
+   "from": 419,
+   "to": 422
+  },
+  {
+   "t": "entregas",
+   "from": 422,
+   "to": 428
+  },
+  {
+   "t": "tus",
+   "from": 428,
+   "to": 432
+  },
+  {
+   "t": "fotografías",
+   "from": 432,
+   "to": 448
+  },
+  {
+   "t": "también",
+   "from": 448,
+   "to": 456
+  },
+  {
+   "t": "habla",
+   "from": 456,
+   "to": 468
+  },
+  {
+   "t": "de",
+   "from": 468,
+   "to": 473
+  },
+  {
+   "t": "tu",
+   "from": 473,
+   "to": 476
+  },
+  {
+   "t": "marca",
+   "from": 476,
+   "to": 488
+  },
+  {
+   "t": "en",
+   "from": 488,
+   "to": 497
+  },
+  {
+   "t": "halora",
+   "from": 497,
+   "to": 504
+  },
+  {
+   "t": "hemos",
+   "from": 504,
+   "to": 510
+  },
+  {
+   "t": "creado",
+   "from": 510,
+   "to": 519
+  },
+  {
+   "t": "unas",
+   "from": 519,
+   "to": 524
+  },
+  {
+   "t": "galerías",
+   "from": 524,
+   "to": 535
+  },
+  {
+   "t": "de",
+   "from": 535,
+   "to": 538
+  },
+  {
+   "t": "entrega",
+   "from": 538,
+   "to": 546
+  },
+  {
+   "t": "bonitas",
+   "from": 546,
+   "to": 562
+  },
+  {
+   "t": "elegantes",
+   "from": 562,
+   "to": 574
+  },
+  {
+   "t": "totalmente",
+   "from": 574,
+   "to": 584
+  },
+  {
+   "t": "personalizables",
+   "from": 584,
+   "to": 608
+  },
+  {
+   "t": "para",
+   "from": 608,
+   "to": 615
+  },
+  {
+   "t": "que",
+   "from": 615,
+   "to": 618
+  },
+  {
+   "t": "puedas",
+   "from": 618,
+   "to": 627
+  },
+  {
+   "t": "adaptarlas",
+   "from": 627,
+   "to": 644
+  },
+  {
+   "t": "a",
+   "from": 644,
+   "to": 648
+  },
+  {
+   "t": "tu",
+   "from": 648,
+   "to": 652
+  },
+  {
+   "t": "marca",
+   "from": 652,
+   "to": 660
+  },
+  {
+   "t": "y",
+   "from": 660,
+   "to": 665
+  },
+  {
+   "t": "conseguir",
+   "from": 665,
+   "to": 675
+  },
+  {
+   "t": "que",
+   "from": 675,
+   "to": 680
+  },
+  {
+   "t": "tus",
+   "from": 680,
+   "to": 684
+  },
+  {
+   "t": "clientes",
+   "from": 684,
+   "to": 696
+  },
+  {
+   "t": "disfruten",
+   "from": 696,
+   "to": 709
+  },
+  {
+   "t": "de",
+   "from": 709,
+   "to": 713
+  },
+  {
+   "t": "tus",
+   "from": 713,
+   "to": 717
+  },
+  {
+   "t": "fotos",
+   "from": 717,
+   "to": 732
+  },
+  {
+   "t": "porque",
+   "from": 732,
+   "to": 747
+  },
+  {
+   "t": "la",
+   "from": 747,
+   "to": 751
+  },
+  {
+   "t": "experiencia",
+   "from": 751,
+   "to": 762
+  },
+  {
+   "t": "del",
+   "from": 762,
+   "to": 768
+  },
+  {
+   "t": "cliente",
+   "from": 768,
+   "to": 780
+  },
+  {
+   "t": "no",
+   "from": 780,
+   "to": 786
+  },
+  {
+   "t": "termina",
+   "from": 786,
+   "to": 798
+  },
+  {
+   "t": "cuando",
+   "from": 798,
+   "to": 804
+  },
+  {
+   "t": "acaba",
+   "from": 804,
+   "to": 811
+  },
+  {
+   "t": "la",
+   "from": 811,
+   "to": 815
+  },
+  {
+   "t": "sesión",
+   "from": 815,
+   "to": 829
+  },
+  {
+   "t": "¿y",
+   "from": 829,
+   "to": 834
+  },
+  {
+   "t": "tú?",
+   "from": 834,
+   "to": 843
+  },
+  {
+   "t": "¿cómo",
+   "from": 843,
+   "to": 854
+  },
+  {
+   "t": "entregas",
+   "from": 854,
+   "to": 866
+  },
+  {
+   "t": "tus",
+   "from": 866,
+   "to": 869
+  },
+  {
+   "t": "fotos",
+   "from": 869,
+   "to": 877
+  },
+  {
+   "t": "actualmente?",
+   "from": 877,
+   "to": 899
+  }
+ ],
+ "phrases": [
+  {
+   "from": 2,
+   "to": 79,
+   "entry": "type",
+   "lines": [
+    {
+     "text": "tus fotos merecen",
+     "at": 2
+    },
+    {
+     "text": "_más que un *enlace*_",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "from": 102,
+   "to": 281,
+   "size": 78,
+   "lines": [
+    {
+     "text": "algo *práctico*",
+     "at": 102
+    },
+    {
+     "text": "*fácil* de descargar",
+     "at": 188
+    },
+    {
+     "text": "_y además *bonito*_",
+     "at": 247
+    }
+   ]
+  },
+  {
+   "from": 293,
+   "to": 392,
+   "size": 78,
+   "lines": [
+    {
+     "text": "¿cuidas cada *detalle*",
+     "at": 293
+    },
+    {
+     "text": "_menos el último?_",
+     "at": 355
+    }
+   ]
+  },
+  {
+   "from": 397,
+   "to": 488,
+   "lines": [
+    {
+     "text": "cómo *entregas*",
+     "at": 397
+    },
+    {
+     "text": "_habla de tu marca_",
+     "at": 448
+    }
+   ]
+  },
+  {
+   "from": 747,
+   "to": 829,
+   "size": 78,
+   "lines": [
+    {
+     "text": "la *experiencia* sigue",
+     "at": 747
+    },
+    {
+     "text": "_tras la sesión_",
+     "at": 796
+    }
+   ]
+  },
+  {
+   "from": 840,
+   "to": 899,
+   "lines": [
+    {
+     "text": "¿cómo *entregas*",
+     "at": 840
+    },
+    {
+     "text": "_tus fotos?_",
+     "at": 840
+    }
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "from": 496,
+   "to": 731,
+   "file": "diseno.mp4"
+  }
+ ]
+}

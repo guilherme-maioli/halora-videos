@@ -1,0 +1,146 @@
+{
+ "colors": {
+  "caption": "#58412f",
+  "phrase": "#fff3b0"
+ },
+ "captionFix": {
+  "otros": "dos"
+ },
+ "segments": [
+  {
+   "from": 0.86,
+   "to": 3.85,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "punch": {
+    "at": 2.9,
+    "scale": 1.13,
+    "len": 1.2
+   }
+  },
+  {
+   "from": 4.0,
+   "to": 6.45,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "from": 6.95,
+   "to": 9.52,
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "lift": true
+  },
+  {
+   "from": 10.5,
+   "to": 16.36,
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "lift": true
+  },
+  {
+   "from": 18.37,
+   "to": 24.72,
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "lift": true
+  },
+  {
+   "from": 25.73,
+   "to": 28.14,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "punch": {
+    "at": 27.6,
+    "scale": 1.13,
+    "len": 1.2
+   }
+  },
+  {
+   "from": 30.3,
+   "to": 32.92,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "from": 1.0,
+   "to": 3.85,
+   "entry": "type",
+   "lines": [
+    "enseñar no es",
+    "_*entregar*_"
+   ]
+  },
+  {
+   "from": 4.16,
+   "to": 6.45,
+   "lines": [
+    {
+     "text": "dos *momentos*",
+     "at": 4.16
+    },
+    {
+     "text": "_dos objetivos_",
+     "at": 4.82
+    }
+   ]
+  },
+  {
+   "from": 25.8,
+   "to": 28.14,
+   "lines": [
+    {
+     "text": "una para *vender*",
+     "at": 25.8
+    },
+    {
+     "text": "otra para _*entregar*_",
+     "at": 27.22
+    }
+   ],
+   "size": 78
+  },
+  {
+   "from": 30.66,
+   "to": 32.92,
+   "lines": [
+    "¿ya *diferencias*",
+    "_estos dos procesos?_"
+   ],
+   "size": 78
+  }
+ ],
+ "screens": [
+  {
+   "from": 7.08,
+   "to": 9.52,
+   "file": "tipos.mp4"
+  },
+  {
+   "from": 10.5,
+   "to": 16.36,
+   "file": "seleccion.mp4"
+  },
+  {
+   "from": 18.37,
+   "to": 24.72,
+   "file": "entrega.mp4"
+  }
+ ]
+}

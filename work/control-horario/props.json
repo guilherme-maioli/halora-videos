@@ -1,0 +1,179 @@
+{
+ "frames": 897,
+ "colors": {
+  "caption": "#58412f",
+  "phrase": "#58412f",
+  "background": "#e3dbd3"
+ },
+ "photo": {
+  "from": 0,
+  "to": 114
+ },
+ "window": {
+  "x": 50,
+  "y": 560,
+  "w": 980,
+  "h": 1000
+ },
+ "end": 795,
+ "phrases": [
+  {
+   "from": 3,
+   "to": 111,
+   "y": 740,
+   "size": 92,
+   "lines": [
+    {
+     "text": "el control horario",
+     "at": 3
+    },
+    {
+     "text": "de tu equipo,",
+     "at": 3
+    },
+    {
+     "text": "_sin *salir* de Halora_",
+     "at": 3
+    }
+   ],
+   "entry": "type"
+  },
+  {
+   "from": 120,
+   "to": 195,
+   "y": 270,
+   "size": 82,
+   "lines": [
+    {
+     "text": "nuevo *control horario*",
+     "at": 120
+    },
+    {
+     "text": "_en Halora_",
+     "at": 120
+    }
+   ]
+  },
+  {
+   "from": 198,
+   "to": 306,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    {
+     "text": "ficha su jornada",
+     "at": 198
+    },
+    {
+     "text": "_con un *clic*_",
+     "at": 222
+    }
+   ]
+  },
+  {
+   "from": 309,
+   "to": 390,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    {
+     "text": "y también",
+     "at": 309
+    },
+    {
+     "text": "_las *pausas*_",
+     "at": 327
+    }
+   ]
+  },
+  {
+   "from": 393,
+   "to": 492,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    {
+     "text": "ves quién está",
+     "at": 393
+    },
+    {
+     "text": "_*trabajando*_",
+     "at": 414
+    }
+   ]
+  },
+  {
+   "from": 495,
+   "to": 591,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    {
+     "text": "las *horas*",
+     "at": 495
+    },
+    {
+     "text": "_de cada semana_",
+     "at": 516
+    }
+   ]
+  },
+  {
+   "from": 594,
+   "to": 690,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    {
+     "text": "¿un *olvido*?",
+     "at": 594
+    },
+    {
+     "text": "_se corrige aquí_",
+     "at": 621
+    }
+   ]
+  },
+  {
+   "from": 693,
+   "to": 789,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    {
+     "text": "y todo el mes",
+     "at": 693
+    },
+    {
+     "text": "_en *PDF* o Excel_",
+     "at": 720
+    }
+   ]
+  },
+  {
+   "from": 801,
+   "to": 897,
+   "y": 780,
+   "size": 100,
+   "lines": [
+    {
+     "text": "ya disponible",
+     "at": 801
+    },
+    {
+     "text": "_en *Halora*_",
+     "at": 801
+    }
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "from": 111,
+   "to": 801,
+   "file": "horario.mp4"
+  }
+ ],
+ "segments": [],
+ "captions": []
+}

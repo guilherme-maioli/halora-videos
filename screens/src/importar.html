@@ -1,0 +1,32 @@
+<!-- duration: 3.4 -->
+<!-- photos: maquetador -->
+<div id="imp-a" class="abs" style="inset:0">
+  <h2 class="abs serif" style="left:40px;top:30px;font-size:36px">Importar fotos</h2>
+  <div class="abs" style="left:40px;top:98px;display:flex;gap:12px"><span class="pill">Ordenador</span><span class="pill">Galería de entrega</span><span class="pill on">Galería de selección</span></div>
+  <div class="abs line" style="left:40px;top:172px;width:860px;height:64px;background:#fff;border-color:#998066"><span class="abs" style="left:22px;top:15px">Leo</span></div>
+  <div id="imp-r1" class="abs line" style="left:40px;top:256px;width:860px;height:140px;background:#fff"><i class="photo ph-cover" style="left:12px;top:12px;width:112px;height:112px;border-radius:10px"></i><b class="abs serif" style="left:150px;top:30px;font-size:30px">Los primeros días de Leo</b><span class="abs muted" style="left:150px;top:76px;font-size:23px">20 fotos</span></div>
+  <div id="imp-r2" class="abs line" style="left:40px;top:412px;width:860px;height:140px;background:#fff"><i class="photo ph-detail" style="left:12px;top:12px;width:112px;height:112px;border-radius:10px"></i><b class="abs serif" style="left:150px;top:30px;font-size:30px">Leo · Detalles</b><span class="abs muted" style="left:150px;top:76px;font-size:23px">6 fotos</span></div>
+</div>
+<div id="imp-b" class="abs" style="inset:0;background:#f7f5f3">
+  <h2 class="abs serif" style="left:40px;top:30px;font-size:36px">Los primeros días de Leo</h2>
+  <div id="imp-go" class="abs btn" style="right:40px;top:24px;width:190px;height:58px">Importar</div>
+  <div id="imp-g1" class="photo ph-g1 g" style="left:40px;top:108px;width:206px;height:216px;border-radius:12px"></div>
+  <div id="imp-g2" class="photo ph-s3b g" style="left:258px;top:108px;width:206px;height:216px;border-radius:12px"></div>
+  <div id="imp-g3" class="photo ph-g2 g" style="left:476px;top:108px;width:206px;height:216px;border-radius:12px"></div>
+  <div id="imp-g4" class="photo ph-s4a g" style="left:694px;top:108px;width:206px;height:216px;border-radius:12px"></div>
+  <div id="imp-g5" class="photo ph-s1b g" style="left:40px;top:336px;width:206px;height:216px;border-radius:12px"></div>
+  <div id="imp-g6" class="photo ph-s3new g" style="left:258px;top:336px;width:206px;height:216px;border-radius:12px"></div>
+  <div id="imp-g7" class="photo ph-s2c g" style="left:476px;top:336px;width:206px;height:216px;border-radius:12px"></div>
+  <div id="imp-g8" class="photo ph-s1a g" style="left:694px;top:336px;width:206px;height:216px;border-radius:12px"></div>
+  <div id="imp-ok" class="abs btn" style="left:250px;top:486px;width:440px;height:66px;background:#1a1a1a;color:#fff;border-radius:99px;font-size:26px">20 fotos importadas</div>
+</div>
+<script>
+place(560, 470);
+move(640, 330, 1.15, 0.7); click(1.25, "#imp-r1");
+tl.fromTo("#imp-r1", { backgroundColor: "#ffffff" }, { backgroundColor: "#eee6dd", duration: 0.15 }, 1.1);
+tl.fromTo("#imp-b", { opacity: 0 }, { opacity: 1, duration: 0.18 }, 1.42);
+tl.fromTo(".g", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.3, stagger: 0.035, ease: "power3.out" }, 1.45);
+hide("#imp-a", 1.42, 0.04);
+move(866, 66, 2.2, 0.5); click(2.28, "#imp-go");
+show("#imp-ok", 2.45, 0.3, 24);
+</script>

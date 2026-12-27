@@ -1,0 +1,139 @@
+{
+ "kind": "solo",
+ "seconds": 29.9,
+ "colors": {
+  "caption": "#58412f",
+  "phrase": "#58412f",
+  "background": "#e3dbd3"
+ },
+ "photo": {
+  "from": 0,
+  "to": 3.8
+ },
+ "window": {
+  "x": 50,
+  "y": 560,
+  "w": 980,
+  "h": 1000
+ },
+ "end": 26.5,
+ "screens": [
+  {
+   "from": 3.7,
+   "to": 26.7,
+   "file": "horario.mp4"
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0.1,
+   "to": 3.7,
+   "y": 740,
+   "size": 92,
+   "lines": [
+    "el control horario",
+    "de tu equipo,",
+    "_sin *salir* de Halora_"
+   ],
+   "entry": "type"
+  },
+  {
+   "from": 4.0,
+   "to": 6.5,
+   "y": 270,
+   "size": 82,
+   "lines": [
+    "nuevo *control horario*",
+    "_en Halora_"
+   ]
+  },
+  {
+   "from": 6.6,
+   "to": 10.2,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    "ficha su jornada",
+    {
+     "text": "_con un *clic*_",
+     "at": 7.4
+    }
+   ]
+  },
+  {
+   "from": 10.3,
+   "to": 13.0,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    "y también",
+    {
+     "text": "_las *pausas*_",
+     "at": 10.9
+    }
+   ]
+  },
+  {
+   "from": 13.1,
+   "to": 16.4,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    "ves quién está",
+    {
+     "text": "_*trabajando*_",
+     "at": 13.8
+    }
+   ]
+  },
+  {
+   "from": 16.5,
+   "to": 19.7,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    "las *horas*",
+    {
+     "text": "_de cada semana_",
+     "at": 17.2
+    }
+   ]
+  },
+  {
+   "from": 19.8,
+   "to": 23.0,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    "¿un *olvido*?",
+    {
+     "text": "_se corrige aquí_",
+     "at": 20.7
+    }
+   ]
+  },
+  {
+   "from": 23.1,
+   "to": 26.3,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    "y todo el mes",
+    {
+     "text": "_en *PDF* o Excel_",
+     "at": 24.0
+    }
+   ]
+  },
+  {
+   "from": 26.7,
+   "to": 29.9,
+   "y": 780,
+   "size": 100,
+   "lines": [
+    "ya disponible",
+    "_en *Halora*_"
+   ]
+  }
+ ]
+}

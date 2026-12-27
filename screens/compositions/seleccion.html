@@ -1,0 +1,78 @@
+<template>
+<style>/* Look of the Halora app, read from app.halora.app on 2026-12-26 */
+@font-face { font-family: "Lora"; font-weight: 600; src: url("assets/fonts/lora-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lora"; font-weight: 700; src: url("assets/fonts/lora-latin-700-normal.woff2") format("woff2"); }
+#root { position: absolute; inset: 0; background: #f7f5f3; font-family: "Inter", sans-serif; color: #1a1a1a; font-size: 24px; overflow: hidden; }
+#root * { box-sizing: border-box; margin: 0; }
+.serif { font-family: "Lora", serif; font-weight: 700; letter-spacing: -0.01em; }
+.abs { position: absolute; }
+.muted { color: #6b6661; }
+.line { border: 2px solid rgba(153,128,102,.4); border-radius: 10px; }
+.pill { display: inline-flex; align-items: center; height: 46px; padding: 0 20px; border-radius: 99px; border: 2px solid rgba(153,128,102,.4); font-size: 21px; white-space: nowrap; }
+.btn { display: flex; align-items: center; justify-content: center; border-radius: 10px; background: #d6ccc2; font-weight: 500; }
+.on { background: #d6ccc2; border-color: #d6ccc2; }
+.label { font-family: "Lora", serif; font-weight: 600; font-size: 19px; letter-spacing: .04em; color: #666; }
+.photo { position: absolute; background-size: cover; background-position: center; overflow: hidden; }
+.cursor { position: absolute; left: 0; top: 0; width: 44px; height: 44px; z-index: 50; }
+.ph-p1 { background-image: url("assets/demo/galerias/p1.jpg"); background-position: 50% 50%; }
+.ph-p2 { background-image: url("assets/demo/galerias/p2.jpg"); background-position: 50% 20%; }
+.ph-p3 { background-image: url("assets/demo/galerias/p3.jpg"); background-position: 50% 25%; }
+.ph-p4 { background-image: url("assets/demo/galerias/p4.jpg"); background-position: 50% 20%; }
+.ph-p5 { background-image: url("assets/demo/galerias/p5.jpg"); background-position: 50% 55%; }
+.ph-p6 { background-image: url("assets/demo/galerias/p6.jpg"); background-position: 50% 50%; }
+.ph-p7 { background-image: url("assets/demo/galerias/p7.jpg"); background-position: 50% 40%; }
+.ph-p8 { background-image: url("assets/demo/galerias/p8.jpg"); background-position: 50% 35%; }
+.ph-p9 { background-image: url("assets/demo/galerias/p9.jpg"); background-position: 50% 30%; }
+</style>
+<div id="root" data-composition-id="seleccion" data-start="0" data-duration="6.4" data-width="940" data-height="590">
+<div id="seleccion-cam" class="abs" style="inset:0"><!-- duration: 6.4 -->
+<!-- photos: galerias -->
+<div id="sel-page" class="abs" style="left:0;top:0;width:940px;height:1400px">
+  <i class="photo ph-p4" style="left:0;top:0;width:940px;height:590px;background-position:50% 17%"></i>
+  <div class="abs" style="left:0;top:0;width:940px;height:590px;background:linear-gradient(rgba(30,22,16,.05) 40%,rgba(30,22,16,.62))"></div>
+  <h2 class="abs serif" style="left:0;top:398px;width:940px;text-align:center;font-size:58px;color:#fff">Esperando a Vega</h2>
+  <div id="sel-ver" class="abs" style="left:370px;top:488px;width:200px;height:60px;border:2px solid #fff;border-radius:10px;color:#fff;font-weight:600;display:flex;align-items:center;justify-content:center">Ver galería</div>
+  <div id="sel-all" class="abs btn" style="left:486px;top:608px;width:434px;height:68px;font-size:26px;font-weight:600"><span class="abs" style="left:24px;top:18px;width:32px;height:32px;border:3px solid #1a1a1a;border-radius:7px"><svg id="sel-chk" viewBox="0 0 24 24" style="position:absolute;inset:0;width:26px;height:26px"><path d="M4 12.500l5.500 5.500L20 6.500" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="padding-left:40px;white-space:nowrap">Las quiero todas - 290 €</span></div>
+  <div class="abs" style="left:0;top:694px;width:940px;height:680px"><div class="abs sel-g" style="left:20px;top:0px;width:219px;height:328px"><i class="photo ph-p1" style="inset:0;border-radius:8px;background-position:50% 50%"></i><div id="sel-w1" class="abs" style="right:9px;top:9px;width:48px;height:48px;border-radius:99px;background:rgba(40,32,26,.55);display:flex;align-items:center;justify-content:center"><svg class="gl-ht" viewBox="0 0 24 24" style="width:30px;height:30px"><path id="sel-h1" d="M19 14c1.490-1.460 3-3.210 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.760 0-3 .5-4.500 2-1.500-1.500-2.740-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4.050 3 5.500l7 7z" fill="transparent" stroke="#fff" stroke-width="1.8"/></svg></div></div><div class="abs sel-g" style="left:247px;top:0px;width:219px;height:328px"><i class="photo ph-p2" style="inset:0;border-radius:8px;background-position:50% 50%"></i><div id="sel-w2" class="abs" style="right:9px;top:9px;width:48px;height:48px;border-radius:99px;background:rgba(40,32,26,.55);display:flex;align-items:center;justify-content:center"><svg class="gl-ht" viewBox="0 0 24 24" style="width:30px;height:30px"><path id="sel-h2" d="M19 14c1.490-1.460 3-3.210 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.760 0-3 .5-4.500 2-1.500-1.500-2.740-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4.050 3 5.500l7 7z" fill="transparent" stroke="#fff" stroke-width="1.8"/></svg></div></div><div class="abs sel-g" style="left:474px;top:0px;width:219px;height:328px"><i class="photo ph-p3" style="inset:0;border-radius:8px;background-position:50% 50%"></i><div id="sel-w3" class="abs" style="right:9px;top:9px;width:48px;height:48px;border-radius:99px;background:rgba(40,32,26,.55);display:flex;align-items:center;justify-content:center"><svg class="gl-ht" viewBox="0 0 24 24" style="width:30px;height:30px"><path id="sel-h3" d="M19 14c1.490-1.460 3-3.210 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.760 0-3 .5-4.500 2-1.500-1.500-2.740-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4.050 3 5.500l7 7z" fill="transparent" stroke="#fff" stroke-width="1.8"/></svg></div></div><div class="abs sel-g" style="left:701px;top:0px;width:219px;height:328px"><i class="photo ph-p5" style="inset:0;border-radius:8px;background-position:50% 50%"></i><div id="sel-w4" class="abs" style="right:9px;top:9px;width:48px;height:48px;border-radius:99px;background:rgba(40,32,26,.55);display:flex;align-items:center;justify-content:center"><svg class="gl-ht" viewBox="0 0 24 24" style="width:30px;height:30px"><path id="sel-h4" d="M19 14c1.490-1.460 3-3.210 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.760 0-3 .5-4.500 2-1.500-1.500-2.740-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4.050 3 5.500l7 7z" fill="transparent" stroke="#fff" stroke-width="1.8"/></svg></div></div><div class="abs sel-g" style="left:20px;top:336px;width:219px;height:328px"><i class="photo ph-p6" style="inset:0;border-radius:8px;background-position:50% 50%"></i><div id="sel-w5" class="abs" style="right:9px;top:9px;width:48px;height:48px;border-radius:99px;background:rgba(40,32,26,.55);display:flex;align-items:center;justify-content:center"><svg class="gl-ht" viewBox="0 0 24 24" style="width:30px;height:30px"><path id="sel-h5" d="M19 14c1.490-1.460 3-3.210 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.760 0-3 .5-4.500 2-1.500-1.500-2.740-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4.050 3 5.500l7 7z" fill="transparent" stroke="#fff" stroke-width="1.8"/></svg></div></div><div class="abs sel-g" style="left:247px;top:336px;width:219px;height:328px"><i class="photo ph-p7" style="inset:0;border-radius:8px;background-position:50% 50%"></i><div id="sel-w6" class="abs" style="right:9px;top:9px;width:48px;height:48px;border-radius:99px;background:rgba(40,32,26,.55);display:flex;align-items:center;justify-content:center"><svg class="gl-ht" viewBox="0 0 24 24" style="width:30px;height:30px"><path id="sel-h6" d="M19 14c1.490-1.460 3-3.210 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.760 0-3 .5-4.500 2-1.500-1.500-2.740-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4.050 3 5.500l7 7z" fill="transparent" stroke="#fff" stroke-width="1.8"/></svg></div></div><div class="abs sel-g" style="left:474px;top:336px;width:219px;height:328px"><i class="photo ph-p8" style="inset:0;border-radius:8px;background-position:50% 50%"></i><div id="sel-w7" class="abs" style="right:9px;top:9px;width:48px;height:48px;border-radius:99px;background:rgba(40,32,26,.55);display:flex;align-items:center;justify-content:center"><svg class="gl-ht" viewBox="0 0 24 24" style="width:30px;height:30px"><path id="sel-h7" d="M19 14c1.490-1.460 3-3.210 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.760 0-3 .5-4.500 2-1.500-1.500-2.740-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4.050 3 5.500l7 7z" fill="transparent" stroke="#fff" stroke-width="1.8"/></svg></div></div><div class="abs sel-g" style="left:701px;top:336px;width:219px;height:328px"><i class="photo ph-p9" style="inset:0;border-radius:8px;background-position:50% 50%"></i><div id="sel-w8" class="abs" style="right:9px;top:9px;width:48px;height:48px;border-radius:99px;background:rgba(40,32,26,.55);display:flex;align-items:center;justify-content:center"><svg class="gl-ht" viewBox="0 0 24 24" style="width:30px;height:30px"><path id="sel-h8" d="M19 14c1.490-1.460 3-3.210 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.760 0-3 .5-4.500 2-1.500-1.500-2.740-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4.050 3 5.500l7 7z" fill="transparent" stroke="#fff" stroke-width="1.8"/></svg></div></div></div>
+</div>
+<div id="sel-dim" class="abs" style="inset:0;background:rgba(30,22,16,.45)"></div>
+<div id="sel-pack" class="abs" style="left:150px;top:92px;width:640px;height:406px;background:#fff;border-radius:20px">
+  <h3 class="abs serif" style="left:40px;top:34px;font-size:34px;white-space:nowrap">Elige un pack de fotos extra</h3>
+  <div class="abs line" style="left:40px;top:104px;width:560px;height:76px"><span class="abs" style="left:26px;top:20px;font-size:27px">5 fotos extra · 60 €</span></div>
+  <div id="sel-opt" class="abs line" style="left:40px;top:196px;width:560px;height:76px;border-width:3px"><span class="abs" style="left:25px;top:19px;font-size:27px">10 fotos extra · 100 €</span></div>
+  <div id="sel-add" class="abs btn" style="left:40px;top:300px;width:560px;height:70px;font-size:27px">Añadir al carrito</div>
+</div>
+<svg id="seleccion-cur" class="cursor" viewBox="0 0 24 24"><path d="M5 2l14 13-6.4.6 3.6 6.6-3 1.5-3.5-6.7L5 21z" fill="#111" stroke="#fff" stroke-width="1.5"/></svg></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+const cur = "#seleccion-cur"; let cx = 0, cy = 0;
+const place = (x, y) => { cx = x; cy = y; tl.set(cur, { x, y }, 0); };
+const move = (x, y, at, d = 0.4) => { tl.fromTo(cur, { x: cx, y: cy }, { x, y, duration: d, ease: "power2.inOut", immediateRender: false }, at - d); cx = x; cy = y; };
+const click = (at, target) => { tl.fromTo(cur, { scale: 1 }, { scale: 0.8, duration: 0.08, yoyo: true, repeat: 1, transformOrigin: "0 0", immediateRender: false }, at); if (target) tl.fromTo(target, { scale: 1 }, { scale: 0.96, duration: 0.09, yoyo: true, repeat: 1, immediateRender: false }, at); };
+const show = (t, at, d = 0.28, y = 14) => tl.fromTo(t, { opacity: 0, y }, { opacity: 1, y: 0, duration: d, ease: "power3.out" }, at);
+const hide = (t, at, d = 0.2) => tl.fromTo(t, { opacity: 1 }, { opacity: 0, duration: d, immediateRender: false }, at);
+
+place(700, 300);
+const Y = 590;
+gsap.set(["#sel-dim", "#sel-pack", "#sel-chk"], { opacity: 0 });
+move(500, 526, 0.8, 0.55); click(0.86, "#sel-ver");
+tl.fromTo("#sel-page", { y: 0 }, { y: -Y, duration: 0.6, ease: "power3.inOut" }, 0.98);
+const like = (n, at) => { tl.fromTo("#sel-h" + n, { attr: { fill: "rgba(255,255,255,0)" } }, { attr: { fill: "rgba(255,255,255,1)" }, duration: 0.08, immediateRender: false }, at); tl.fromTo("#sel-w" + n, { scale: 0.6 }, { scale: 1, transformOrigin: "50% 50%", duration: 0.35, ease: "back.out(3)", immediateRender: false }, at); };
+move(212, 144, 2.02, 0.42); click(2.06); like(1, 2.1);
+move(666, 144, 2.5, 0.32); click(2.52); like(3, 2.56);
+move(893, 144, 2.92, 0.28); click(2.94); like(4, 2.98);
+tl.fromTo("#sel-dim", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, 3.28);
+tl.fromTo("#sel-pack", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.32, ease: "power3.out", immediateRender: false }, 3.28);
+move(690, 326, 3.78, 0.4); click(3.82, "#sel-opt");
+tl.fromTo("#sel-opt", { backgroundColor: "#ffffff", borderColor: "rgba(153,128,102,.4)" }, { backgroundColor: "#eee6dd", borderColor: "#998066", duration: 0.12 }, 3.84);
+move(690, 430, 4.26, 0.3); click(4.3, "#sel-add");
+hide(["#sel-dim", "#sel-pack"], 4.5, 0.2);
+move(878, 60, 4.98, 0.42); click(5.02, "#sel-all");
+tl.fromTo("#sel-chk", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, transformOrigin: "50% 50%", duration: 0.25, ease: "back.out(2.500)", immediateRender: false }, 5.06);
+[2, 5, 6, 7, 8].forEach((n, i) => like(n, 5.12 + i * 0.05));
+
+
+window.__timelines["seleccion"] = tl;
+</script>
+</template>

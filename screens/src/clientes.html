@@ -1,0 +1,27 @@
+<!-- duration: 2.1 -->
+<h2 class="abs serif" style="left:40px;top:30px;font-size:36px">Nuevo álbum</h2>
+<div class="abs" style="left:0;right:0;top:94px;height:2px;background:#ddd4ca"></div>
+<span class="abs" style="left:40px;top:116px">Nombre</span>
+<div class="abs line" style="left:40px;top:154px;width:860px;height:66px;padding:15px 20px;background:#fff">Los primeros días de Leo</div>
+<span class="abs" style="left:40px;top:244px">Cliente <span class="muted">(opcional)</span></span>
+<div class="abs line" style="left:40px;top:282px;width:860px;height:66px;background:#fff;border-color:#998066">
+  <span id="cli-ph" class="abs muted" style="left:20px;top:15px">Buscar cliente…</span>
+  <span id="cli-t1" class="abs" style="left:20px;top:15px">Lu</span>
+  <span id="cli-t2" class="abs" style="left:20px;top:15px">Lucía Ferrer</span>
+</div>
+<div id="cli-menu" class="abs line" style="left:40px;top:360px;width:860px;height:196px;background:#fff;box-shadow:0 14px 34px rgba(60,40,20,.16)">
+  <div id="cli-o1" class="abs" style="left:8px;right:8px;top:8px;height:86px;border-radius:8px"><i class="abs btn" style="left:14px;top:14px;width:58px;height:58px;border-radius:50%;font-style:normal;font-size:22px">LF</i><b class="abs" style="left:92px;top:12px;font-weight:500">Lucía Ferrer</b><span class="abs muted" style="left:92px;top:45px;font-size:21px">Newborn</span></div>
+  <div class="abs" style="left:8px;right:8px;top:98px;height:86px"><i class="abs btn" style="left:14px;top:14px;width:58px;height:58px;border-radius:50%;font-style:normal;font-size:22px">LM</i><b class="abs" style="left:92px;top:12px;font-weight:500">Lucas Martín</b><span class="abs muted" style="left:92px;top:45px;font-size:21px">Familia</span></div>
+</div>
+<script>
+place(700, 500);
+tl.fromTo("#cli-ph", { opacity: 1 }, { opacity: 0, duration: 0.01 }, 0.3);
+tl.fromTo("#cli-t1", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 0.3);
+show("#cli-menu", 0.38, 0.25);
+move(430, 410, 0.98, 0.5);
+tl.fromTo("#cli-o1", { backgroundColor: "rgba(238,230,221,0)" }, { backgroundColor: "rgba(238,230,221,1)", duration: 0.12 }, 0.85);
+click(1.05);
+tl.fromTo("#cli-t1", { opacity: 1 }, { opacity: 0, duration: 0.01, immediateRender: false }, 1.18);
+tl.fromTo("#cli-t2", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 1.18);
+hide("#cli-menu", 1.18, 0.15);
+</script>

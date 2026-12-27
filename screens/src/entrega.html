@@ -1,0 +1,26 @@
+<!-- duration: 6.9 -->
+<!-- photos: galerias -->
+<div id="ent-page" class="abs" style="left:0;top:0;width:940px;height:1500px;background:#faf9f5">
+  <div class="abs" style="left:0;top:0;width:940px;height:590px;overflow:hidden"><i id="ent-cov" class="photo ph-p3" style="inset:0;background-position:50% 21%"></i></div>
+  <div class="abs" style="left:0;top:0;width:940px;height:590px;background:linear-gradient(rgba(30,22,16,.05) 40%,rgba(30,22,16,.66))"></div>
+  <div class="abs btn" style="right:28px;top:26px;width:262px;height:60px;border-radius:99px;font-size:24px"><svg viewBox="0 0 24 24" style="width:26px;height:26px;margin-right:10px"><path d="M12 4v11M7.500 11l4.500 4.500 4.500-4.500M5 19.500h14" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Descargar todo</div>
+  <span class="abs" style="left:0;top:368px;width:940px;text-align:center;font-size:20px;letter-spacing:.06em;color:#fff">DICIEMBRE DE 2026</span>
+  <h2 class="abs serif" style="left:0;top:394px;width:940px;text-align:center;font-size:62px;color:#fff">Esperando a Vega</h2>
+  <div id="ent-ver" class="abs btn" style="left:252px;top:494px;width:200px;height:62px;border-radius:99px">Ver galería</div>
+  <div class="abs btn" style="left:472px;top:494px;width:216px;height:62px;border-radius:99px">Ver slideshow</div>
+  <div class="abs" style="left:0;top:590px;width:940px;height:100px;background:#faf9f5;z-index:2"></div>
+  <b class="abs serif" style="left:24px;z-index:3;top:618px;font-size:38px">Fotos</b>
+  <div id="ent-dl" class="abs btn" style="z-index:3;right:20px;top:610px;width:290px;height:66px;border-radius:99px;font-size:26px"><span id="ent-d1" style="display:flex;align-items:center"><svg viewBox="0 0 24 24" style="width:26px;height:26px;margin-right:10px"><path d="M12 4v11M7.500 11l4.500 4.500 4.500-4.500M5 19.500h14" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Descargar todo</span><span id="ent-d2" class="abs" style="left:0;width:290px;text-align:center">Preparando…</span></div>
+  <div id="ent-grid" class="abs" style="left:0;top:698px;width:940px;height:680px"><div class="abs ent-g" style="left:20px;top:0px;width:219px;height:328px"><i class="photo ph-p6" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:247px;top:0px;width:219px;height:328px"><i class="photo ph-p8" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:474px;top:0px;width:219px;height:328px"><i class="photo ph-p4" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:701px;top:0px;width:219px;height:328px"><i class="photo ph-p1" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:20px;top:336px;width:219px;height:328px"><i class="photo ph-p7" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:247px;top:336px;width:219px;height:328px"><i class="photo ph-p2" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:474px;top:336px;width:219px;height:328px"><i class="photo ph-p9" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div><div class="abs ent-g" style="left:701px;top:336px;width:219px;height:328px"><i class="photo ph-p5" style="inset:0;border-radius:8px;background-position:50% 50%"></i></div></div>
+</div>
+<script>
+place(760, 300);
+gsap.set("#ent-d2", { opacity: 0 });
+tl.fromTo("#ent-cov", { scale: 1.1 }, { scale: 1, transformOrigin: "50% 35%", duration: 3.6, ease: "none" }, 0);
+move(420, 530, 2.36, 0.6); click(2.42, "#ent-ver");
+tl.fromTo("#ent-page", { y: 0 }, { y: -590, duration: 0.65, ease: "power3.inOut" }, 2.5);
+move(884, 62, 4.92, 0.5); click(4.98, "#ent-dl");
+hide("#ent-d1", 5.04, 0.1);
+tl.fromTo("#ent-d2", { opacity: 0 }, { opacity: 1, duration: 0.12, immediateRender: false }, 5.12);
+tl.fromTo("#ent-grid", { y: 0 }, { y: -180, duration: 2.9, ease: "sine.inOut" }, 3.45);
+</script>

@@ -1,0 +1,629 @@
+{
+ "frames": 760,
+ "colors": {
+  "caption": "#58412f",
+  "phrase": "#fff3b0"
+ },
+ "segments": [
+  {
+   "src": 26,
+   "at": 0,
+   "len": 90,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "lift": false,
+   "punch": {
+    "at": 61,
+    "scale": 1.13,
+    "len": 36
+   }
+  },
+  {
+   "src": 120,
+   "at": 90,
+   "len": 74,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "lift": false,
+   "punch": null
+  },
+  {
+   "src": 208,
+   "at": 164,
+   "len": 78,
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "lift": true,
+   "punch": null
+  },
+  {
+   "src": 315,
+   "at": 242,
+   "len": 176,
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "lift": true,
+   "punch": null
+  },
+  {
+   "src": 551,
+   "at": 418,
+   "len": 191,
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "lift": true,
+   "punch": null
+  },
+  {
+   "src": 772,
+   "at": 609,
+   "len": 72,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "lift": false,
+   "punch": {
+    "at": 665,
+    "scale": 1.13,
+    "len": 36
+   }
+  },
+  {
+   "src": 909,
+   "at": 681,
+   "len": 79,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "lift": false,
+   "punch": null
+  }
+ ],
+ "captions": [
+  {
+   "t": "no",
+   "from": 0,
+   "to": 4
+  },
+  {
+   "t": "es",
+   "from": 4,
+   "to": 7
+  },
+  {
+   "t": "lo",
+   "from": 7,
+   "to": 10
+  },
+  {
+   "t": "mismo",
+   "from": 10,
+   "to": 18
+  },
+  {
+   "t": "enseñar",
+   "from": 18,
+   "to": 29
+  },
+  {
+   "t": "tus",
+   "from": 29,
+   "to": 33
+  },
+  {
+   "t": "fotos",
+   "from": 33,
+   "to": 41
+  },
+  {
+   "t": "a",
+   "from": 41,
+   "to": 46
+  },
+  {
+   "t": "un",
+   "from": 46,
+   "to": 49
+  },
+  {
+   "t": "cliente",
+   "from": 49,
+   "to": 57
+  },
+  {
+   "t": "que",
+   "from": 57,
+   "to": 61
+  },
+  {
+   "t": "entregárselas",
+   "from": 61,
+   "to": 90
+  },
+  {
+   "t": "son",
+   "from": 90,
+   "to": 95
+  },
+  {
+   "t": "dos",
+   "from": 95,
+   "to": 99
+  },
+  {
+   "t": "momentos",
+   "from": 99,
+   "to": 109
+  },
+  {
+   "t": "con",
+   "from": 109,
+   "to": 115
+  },
+  {
+   "t": "objetivos",
+   "from": 115,
+   "to": 127
+  },
+  {
+   "t": "completamente",
+   "from": 127,
+   "to": 140
+  },
+  {
+   "t": "diferentes",
+   "from": 140,
+   "to": 164
+  },
+  {
+   "t": "por",
+   "from": 164,
+   "to": 168
+  },
+  {
+   "t": "eso",
+   "from": 168,
+   "to": 172
+  },
+  {
+   "t": "en",
+   "from": 172,
+   "to": 175
+  },
+  {
+   "t": "halora",
+   "from": 175,
+   "to": 182
+  },
+  {
+   "t": "hemos",
+   "from": 182,
+   "to": 191
+  },
+  {
+   "t": "creado",
+   "from": 191,
+   "to": 201
+  },
+  {
+   "t": "dos",
+   "from": 201,
+   "to": 209
+  },
+  {
+   "t": "tipos",
+   "from": 209,
+   "to": 218
+  },
+  {
+   "t": "de",
+   "from": 218,
+   "to": 222
+  },
+  {
+   "t": "galerías",
+   "from": 222,
+   "to": 242
+  },
+  {
+   "t": "las",
+   "from": 242,
+   "to": 247
+  },
+  {
+   "t": "galerías",
+   "from": 247,
+   "to": 258
+  },
+  {
+   "t": "de",
+   "from": 258,
+   "to": 262
+  },
+  {
+   "t": "selección",
+   "from": 262,
+   "to": 276
+  },
+  {
+   "t": "donde",
+   "from": 276,
+   "to": 280
+  },
+  {
+   "t": "tus",
+   "from": 280,
+   "to": 286
+  },
+  {
+   "t": "clientes",
+   "from": 286,
+   "to": 296
+  },
+  {
+   "t": "pueden",
+   "from": 296,
+   "to": 302
+  },
+  {
+   "t": "elegir",
+   "from": 302,
+   "to": 310
+  },
+  {
+   "t": "sus",
+   "from": 310,
+   "to": 315
+  },
+  {
+   "t": "fotos",
+   "from": 315,
+   "to": 321
+  },
+  {
+   "t": "favoritas",
+   "from": 321,
+   "to": 342
+  },
+  {
+   "t": "comprar",
+   "from": 342,
+   "to": 349
+  },
+  {
+   "t": "fotos",
+   "from": 349,
+   "to": 357
+  },
+  {
+   "t": "adicionales",
+   "from": 357,
+   "to": 375
+  },
+  {
+   "t": "o",
+   "from": 375,
+   "to": 379
+  },
+  {
+   "t": "incluso",
+   "from": 379,
+   "to": 387
+  },
+  {
+   "t": "la",
+   "from": 387,
+   "to": 391
+  },
+  {
+   "t": "galería",
+   "from": 391,
+   "to": 399
+  },
+  {
+   "t": "completa",
+   "from": 399,
+   "to": 418
+  },
+  {
+   "t": "y",
+   "from": 418,
+   "to": 421
+  },
+  {
+   "t": "la",
+   "from": 421,
+   "to": 424
+  },
+  {
+   "t": "galería",
+   "from": 424,
+   "to": 433
+  },
+  {
+   "t": "de",
+   "from": 433,
+   "to": 438
+  },
+  {
+   "t": "entrega",
+   "from": 438,
+   "to": 448
+  },
+  {
+   "t": "pensadas",
+   "from": 448,
+   "to": 459
+  },
+  {
+   "t": "para",
+   "from": 459,
+   "to": 464
+  },
+  {
+   "t": "que",
+   "from": 464,
+   "to": 467
+  },
+  {
+   "t": "tus",
+   "from": 467,
+   "to": 472
+  },
+  {
+   "t": "clientes",
+   "from": 472,
+   "to": 483
+  },
+  {
+   "t": "reciban",
+   "from": 483,
+   "to": 493
+  },
+  {
+   "t": "sus",
+   "from": 493,
+   "to": 499
+  },
+  {
+   "t": "fotos",
+   "from": 499,
+   "to": 507
+  },
+  {
+   "t": "finales",
+   "from": 507,
+   "to": 526
+  },
+  {
+   "t": "disfruten",
+   "from": 526,
+   "to": 538
+  },
+  {
+   "t": "de",
+   "from": 538,
+   "to": 543
+  },
+  {
+   "t": "ellas",
+   "from": 543,
+   "to": 553
+  },
+  {
+   "t": "y",
+   "from": 553,
+   "to": 559
+  },
+  {
+   "t": "puedan",
+   "from": 559,
+   "to": 566
+  },
+  {
+   "t": "descargárselas",
+   "from": 566,
+   "to": 585
+  },
+  {
+   "t": "y",
+   "from": 585,
+   "to": 588
+  },
+  {
+   "t": "compartirlas",
+   "from": 588,
+   "to": 609
+  },
+  {
+   "t": "una",
+   "from": 609,
+   "to": 621
+  },
+  {
+   "t": "galería",
+   "from": 621,
+   "to": 630
+  },
+  {
+   "t": "es",
+   "from": 630,
+   "to": 633
+  },
+  {
+   "t": "para",
+   "from": 633,
+   "to": 637
+  },
+  {
+   "t": "vender",
+   "from": 637,
+   "to": 646
+  },
+  {
+   "t": "y",
+   "from": 646,
+   "to": 654
+  },
+  {
+   "t": "la",
+   "from": 654,
+   "to": 657
+  },
+  {
+   "t": "otra",
+   "from": 657,
+   "to": 660
+  },
+  {
+   "t": "para",
+   "from": 660,
+   "to": 665
+  },
+  {
+   "t": "entregar",
+   "from": 665,
+   "to": 681
+  },
+  {
+   "t": "¿y",
+   "from": 681,
+   "to": 685
+  },
+  {
+   "t": "tú?",
+   "from": 685,
+   "to": 692
+  },
+  {
+   "t": "¿ya",
+   "from": 692,
+   "to": 697
+  },
+  {
+   "t": "diferencias",
+   "from": 697,
+   "to": 710
+  },
+  {
+   "t": "estos",
+   "from": 710,
+   "to": 716
+  },
+  {
+   "t": "dos",
+   "from": 716,
+   "to": 721
+  },
+  {
+   "t": "procesos",
+   "from": 721,
+   "to": 735
+  },
+  {
+   "t": "en",
+   "from": 735,
+   "to": 738
+  },
+  {
+   "t": "tu",
+   "from": 738,
+   "to": 741
+  },
+  {
+   "t": "negocio?",
+   "from": 741,
+   "to": 760
+  }
+ ],
+ "phrases": [
+  {
+   "from": 4,
+   "to": 90,
+   "entry": "type",
+   "lines": [
+    {
+     "text": "enseñar no es",
+     "at": 4
+    },
+    {
+     "text": "_*entregar*_",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "from": 95,
+   "to": 164,
+   "lines": [
+    {
+     "text": "dos *momentos*",
+     "at": 95
+    },
+    {
+     "text": "_dos objetivos_",
+     "at": 115
+    }
+   ]
+  },
+  {
+   "from": 611,
+   "to": 681,
+   "lines": [
+    {
+     "text": "una para *vender*",
+     "at": 611
+    },
+    {
+     "text": "otra para _*entregar*_",
+     "at": 654
+    }
+   ],
+   "size": 78
+  },
+  {
+   "from": 692,
+   "to": 760,
+   "lines": [
+    {
+     "text": "¿ya *diferencias*",
+     "at": 692
+    },
+    {
+     "text": "_estos dos procesos?_",
+     "at": 692
+    }
+   ],
+   "size": 78
+  }
+ ],
+ "screens": [
+  {
+   "from": 168,
+   "to": 242,
+   "file": "tipos.mp4"
+  },
+  {
+   "from": 242,
+   "to": 418,
+   "file": "seleccion.mp4"
+  },
+  {
+   "from": 418,
+   "to": 609,
+   "file": "entrega.mp4"
+  }
+ ]
+}

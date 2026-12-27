@@ -1,0 +1,1196 @@
+{
+ "frames": 1619,
+ "colors": {
+  "caption": "#58412f",
+  "phrase": "#fff3b0"
+ },
+ "segments": [
+  {
+   "src": 19,
+   "at": 0,
+   "len": 117,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "lift": false,
+   "punch": {
+    "at": 78,
+    "scale": 1.14,
+    "len": 42
+   }
+  },
+  {
+   "src": 147,
+   "at": 117,
+   "len": 109,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "lift": false,
+   "punch": null
+  },
+  {
+   "src": 272,
+   "at": 226,
+   "len": 99,
+   "zoom": [
+    1.05,
+    1.1
+   ],
+   "lift": false,
+   "punch": {
+    "at": 293,
+    "scale": 1.2,
+    "len": 33
+   }
+  },
+  {
+   "src": 427,
+   "at": 325,
+   "len": 217,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "lift": false,
+   "punch": null
+  },
+  {
+   "src": 694,
+   "at": 542,
+   "len": 105,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "lift": false,
+   "punch": {
+    "at": 597,
+    "scale": 1.16,
+    "len": 51
+   }
+  },
+  {
+   "src": 842,
+   "at": 647,
+   "len": 206,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "lift": false,
+   "punch": {
+    "at": 796,
+    "scale": 1.17,
+    "len": 36
+   }
+  },
+  {
+   "src": 1106,
+   "at": 853,
+   "len": 93,
+   "zoom": [
+    1.04,
+    1.075
+   ],
+   "lift": true,
+   "punch": null
+  },
+  {
+   "src": 1215,
+   "at": 946,
+   "len": 48,
+   "zoom": [
+    1.04,
+    1.075
+   ],
+   "lift": true,
+   "punch": null
+  },
+  {
+   "src": 1286,
+   "at": 994,
+   "len": 173,
+   "zoom": [
+    1.04,
+    1.075
+   ],
+   "lift": true,
+   "punch": null
+  },
+  {
+   "src": 1500,
+   "at": 1167,
+   "len": 268,
+   "zoom": [
+    1.04,
+    1.075
+   ],
+   "lift": true,
+   "punch": null
+  },
+  {
+   "src": 1802,
+   "at": 1435,
+   "len": 100,
+   "zoom": [
+    1.04,
+    1.075
+   ],
+   "lift": true,
+   "punch": null
+  },
+  {
+   "src": 1953,
+   "at": 1535,
+   "len": 84,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "lift": false,
+   "punch": {
+    "at": 1592,
+    "scale": 1.14,
+    "len": 60
+   }
+  }
+ ],
+ "captions": [
+  {
+   "t": "soy",
+   "from": 0,
+   "to": 5
+  },
+  {
+   "t": "jessica",
+   "from": 5,
+   "to": 14
+  },
+  {
+   "t": "lima",
+   "from": 14,
+   "to": 22
+  },
+  {
+   "t": "y",
+   "from": 22,
+   "to": 25
+  },
+  {
+   "t": "llevo",
+   "from": 25,
+   "to": 31
+  },
+  {
+   "t": "10",
+   "from": 31,
+   "to": 39
+  },
+  {
+   "t": "años",
+   "from": 39,
+   "to": 47
+  },
+  {
+   "t": "siendo",
+   "from": 47,
+   "to": 53
+  },
+  {
+   "t": "fotógrafa",
+   "from": 53,
+   "to": 68
+  },
+  {
+   "t": "y",
+   "from": 68,
+   "to": 71
+  },
+  {
+   "t": "haciendo",
+   "from": 71,
+   "to": 78
+  },
+  {
+   "t": "muchos",
+   "from": 78,
+   "to": 92
+  },
+  {
+   "t": "álbumes",
+   "from": 92,
+   "to": 117
+  },
+  {
+   "t": "en",
+   "from": 117,
+   "to": 127
+  },
+  {
+   "t": "mi",
+   "from": 127,
+   "to": 131
+  },
+  {
+   "t": "trayectoria",
+   "from": 131,
+   "to": 146
+  },
+  {
+   "t": "he",
+   "from": 146,
+   "to": 149
+  },
+  {
+   "t": "utilizado",
+   "from": 149,
+   "to": 161
+  },
+  {
+   "t": "3",
+   "from": 161,
+   "to": 166
+  },
+  {
+   "t": "programas",
+   "from": 166,
+   "to": 179
+  },
+  {
+   "t": "diferentes",
+   "from": 179,
+   "to": 190
+  },
+  {
+   "t": "para",
+   "from": 190,
+   "to": 200
+  },
+  {
+   "t": "poder",
+   "from": 200,
+   "to": 206
+  },
+  {
+   "t": "maquetarlos",
+   "from": 206,
+   "to": 226
+  },
+  {
+   "t": "y",
+   "from": 226,
+   "to": 229
+  },
+  {
+   "t": "aunque",
+   "from": 229,
+   "to": 234
+  },
+  {
+   "t": "cada",
+   "from": 234,
+   "to": 241
+  },
+  {
+   "t": "uno",
+   "from": 241,
+   "to": 247
+  },
+  {
+   "t": "era",
+   "from": 247,
+   "to": 255
+  },
+  {
+   "t": "mejor",
+   "from": 255,
+   "to": 262
+  },
+  {
+   "t": "que",
+   "from": 262,
+   "to": 266
+  },
+  {
+   "t": "el",
+   "from": 266,
+   "to": 269
+  },
+  {
+   "t": "anterior",
+   "from": 269,
+   "to": 282
+  },
+  {
+   "t": "siempre",
+   "from": 282,
+   "to": 286
+  },
+  {
+   "t": "había",
+   "from": 286,
+   "to": 293
+  },
+  {
+   "t": "algo",
+   "from": 293,
+   "to": 300
+  },
+  {
+   "t": "que",
+   "from": 300,
+   "to": 304
+  },
+  {
+   "t": "echaba",
+   "from": 304,
+   "to": 311
+  },
+  {
+   "t": "en",
+   "from": 311,
+   "to": 314
+  },
+  {
+   "t": "falta",
+   "from": 314,
+   "to": 325
+  },
+  {
+   "t": "en",
+   "from": 325,
+   "to": 331
+  },
+  {
+   "t": "uno",
+   "from": 331,
+   "to": 335
+  },
+  {
+   "t": "echaba",
+   "from": 335,
+   "to": 343
+  },
+  {
+   "t": "de",
+   "from": 343,
+   "to": 346
+  },
+  {
+   "t": "menos",
+   "from": 346,
+   "to": 353
+  },
+  {
+   "t": "ciertas",
+   "from": 353,
+   "to": 365
+  },
+  {
+   "t": "opciones",
+   "from": 365,
+   "to": 373
+  },
+  {
+   "t": "de",
+   "from": 373,
+   "to": 377
+  },
+  {
+   "t": "maquetación",
+   "from": 377,
+   "to": 405
+  },
+  {
+   "t": "en",
+   "from": 405,
+   "to": 410
+  },
+  {
+   "t": "otro",
+   "from": 410,
+   "to": 416
+  },
+  {
+   "t": "la",
+   "from": 416,
+   "to": 419
+  },
+  {
+   "t": "forma",
+   "from": 419,
+   "to": 426
+  },
+  {
+   "t": "de",
+   "from": 426,
+   "to": 429
+  },
+  {
+   "t": "compartirlo",
+   "from": 429,
+   "to": 445
+  },
+  {
+   "t": "con",
+   "from": 445,
+   "to": 449
+  },
+  {
+   "t": "el",
+   "from": 449,
+   "to": 452
+  },
+  {
+   "t": "cliente",
+   "from": 452,
+   "to": 467
+  },
+  {
+   "t": "y",
+   "from": 467,
+   "to": 474
+  },
+  {
+   "t": "en",
+   "from": 474,
+   "to": 479
+  },
+  {
+   "t": "otro",
+   "from": 479,
+   "to": 488
+  },
+  {
+   "t": "cómo",
+   "from": 488,
+   "to": 505
+  },
+  {
+   "t": "se",
+   "from": 505,
+   "to": 509
+  },
+  {
+   "t": "gestionaban",
+   "from": 509,
+   "to": 523
+  },
+  {
+   "t": "los",
+   "from": 523,
+   "to": 527
+  },
+  {
+   "t": "cambios",
+   "from": 527,
+   "to": 542
+  },
+  {
+   "t": "vamos",
+   "from": 542,
+   "to": 552
+  },
+  {
+   "t": "que",
+   "from": 552,
+   "to": 555
+  },
+  {
+   "t": "nunca",
+   "from": 555,
+   "to": 559
+  },
+  {
+   "t": "encontraba",
+   "from": 559,
+   "to": 577
+  },
+  {
+   "t": "uno",
+   "from": 577,
+   "to": 584
+  },
+  {
+   "t": "que",
+   "from": 584,
+   "to": 588
+  },
+  {
+   "t": "tuviera",
+   "from": 588,
+   "to": 597
+  },
+  {
+   "t": "todo",
+   "from": 597,
+   "to": 607
+  },
+  {
+   "t": "lo",
+   "from": 607,
+   "to": 612
+  },
+  {
+   "t": "que",
+   "from": 612,
+   "to": 615
+  },
+  {
+   "t": "yo",
+   "from": 615,
+   "to": 627
+  },
+  {
+   "t": "necesitaba",
+   "from": 627,
+   "to": 647
+  },
+  {
+   "t": "así",
+   "from": 647,
+   "to": 653
+  },
+  {
+   "t": "que",
+   "from": 653,
+   "to": 657
+  },
+  {
+   "t": "decidí",
+   "from": 657,
+   "to": 677
+  },
+  {
+   "t": "junto",
+   "from": 677,
+   "to": 681
+  },
+  {
+   "t": "con",
+   "from": 681,
+   "to": 687
+  },
+  {
+   "t": "aina",
+   "from": 687,
+   "to": 697
+  },
+  {
+   "t": "que",
+   "from": 697,
+   "to": 700
+  },
+  {
+   "t": "si",
+   "from": 700,
+   "to": 703
+  },
+  {
+   "t": "íbamos",
+   "from": 703,
+   "to": 710
+  },
+  {
+   "t": "a",
+   "from": 710,
+   "to": 713
+  },
+  {
+   "t": "crear",
+   "from": 713,
+   "to": 718
+  },
+  {
+   "t": "un",
+   "from": 718,
+   "to": 722
+  },
+  {
+   "t": "maquetador",
+   "from": 722,
+   "to": 737
+  },
+  {
+   "t": "dentro",
+   "from": 737,
+   "to": 747
+  },
+  {
+   "t": "de",
+   "from": 747,
+   "to": 751
+  },
+  {
+   "t": "halora",
+   "from": 751,
+   "to": 758
+  },
+  {
+   "t": "tenía",
+   "from": 758,
+   "to": 766
+  },
+  {
+   "t": "que",
+   "from": 766,
+   "to": 770
+  },
+  {
+   "t": "ser",
+   "from": 770,
+   "to": 775
+  },
+  {
+   "t": "el",
+   "from": 775,
+   "to": 778
+  },
+  {
+   "t": "maquetador",
+   "from": 778,
+   "to": 791
+  },
+  {
+   "t": "que",
+   "from": 791,
+   "to": 796
+  },
+  {
+   "t": "yo",
+   "from": 796,
+   "to": 800
+  },
+  {
+   "t": "siempre",
+   "from": 800,
+   "to": 811
+  },
+  {
+   "t": "había",
+   "from": 811,
+   "to": 816
+  },
+  {
+   "t": "querido",
+   "from": 816,
+   "to": 824
+  },
+  {
+   "t": "tener",
+   "from": 824,
+   "to": 829
+  },
+  {
+   "t": "como",
+   "from": 829,
+   "to": 835
+  },
+  {
+   "t": "fotógrafa",
+   "from": 835,
+   "to": 853
+  },
+  {
+   "t": "poder",
+   "from": 853,
+   "to": 861
+  },
+  {
+   "t": "importar",
+   "from": 861,
+   "to": 871
+  },
+  {
+   "t": "las",
+   "from": 871,
+   "to": 876
+  },
+  {
+   "t": "fotografías",
+   "from": 876,
+   "to": 892
+  },
+  {
+   "t": "de",
+   "from": 892,
+   "to": 897
+  },
+  {
+   "t": "galerías",
+   "from": 897,
+   "to": 909
+  },
+  {
+   "t": "que",
+   "from": 909,
+   "to": 913
+  },
+  {
+   "t": "ya",
+   "from": 913,
+   "to": 918
+  },
+  {
+   "t": "estaban",
+   "from": 918,
+   "to": 927
+  },
+  {
+   "t": "creadas",
+   "from": 927,
+   "to": 946
+  },
+  {
+   "t": "además",
+   "from": 946,
+   "to": 959
+  },
+  {
+   "t": "con",
+   "from": 959,
+   "to": 963
+  },
+  {
+   "t": "la",
+   "from": 963,
+   "to": 966
+  },
+  {
+   "t": "base",
+   "from": 966,
+   "to": 971
+  },
+  {
+   "t": "de",
+   "from": 971,
+   "to": 975
+  },
+  {
+   "t": "clientes",
+   "from": 975,
+   "to": 994
+  },
+  {
+   "t": "tener",
+   "from": 994,
+   "to": 1006
+  },
+  {
+   "t": "muchas",
+   "from": 1006,
+   "to": 1018
+  },
+  {
+   "t": "composiciones",
+   "from": 1018,
+   "to": 1047
+  },
+  {
+   "t": "poder",
+   "from": 1047,
+   "to": 1050
+  },
+  {
+   "t": "personalizar",
+   "from": 1050,
+   "to": 1065
+  },
+  {
+   "t": "los",
+   "from": 1065,
+   "to": 1072
+  },
+  {
+   "t": "márgenes",
+   "from": 1072,
+   "to": 1091
+  },
+  {
+   "t": "cada",
+   "from": 1091,
+   "to": 1095
+  },
+  {
+   "t": "pliego",
+   "from": 1095,
+   "to": 1123
+  },
+  {
+   "t": "que",
+   "from": 1123,
+   "to": 1126
+  },
+  {
+   "t": "sea",
+   "from": 1126,
+   "to": 1130
+  },
+  {
+   "t": "fácil",
+   "from": 1130,
+   "to": 1140
+  },
+  {
+   "t": "de",
+   "from": 1140,
+   "to": 1144
+  },
+  {
+   "t": "montar",
+   "from": 1144,
+   "to": 1167
+  },
+  {
+   "t": "pero",
+   "from": 1167,
+   "to": 1172
+  },
+  {
+   "t": "también",
+   "from": 1172,
+   "to": 1181
+  },
+  {
+   "t": "que",
+   "from": 1181,
+   "to": 1186
+  },
+  {
+   "t": "sea",
+   "from": 1186,
+   "to": 1191
+  },
+  {
+   "t": "fácil",
+   "from": 1191,
+   "to": 1200
+  },
+  {
+   "t": "para",
+   "from": 1200,
+   "to": 1206
+  },
+  {
+   "t": "enviar",
+   "from": 1206,
+   "to": 1213
+  },
+  {
+   "t": "al",
+   "from": 1213,
+   "to": 1218
+  },
+  {
+   "t": "cliente",
+   "from": 1218,
+   "to": 1231
+  },
+  {
+   "t": "y",
+   "from": 1231,
+   "to": 1237
+  },
+  {
+   "t": "como",
+   "from": 1237,
+   "to": 1244
+  },
+  {
+   "t": "él",
+   "from": 1244,
+   "to": 1250
+  },
+  {
+   "t": "lo",
+   "from": 1250,
+   "to": 1254
+  },
+  {
+   "t": "vea",
+   "from": 1254,
+   "to": 1267
+  },
+  {
+   "t": "pasándose",
+   "from": 1267,
+   "to": 1285
+  },
+  {
+   "t": "las",
+   "from": 1285,
+   "to": 1289
+  },
+  {
+   "t": "páginas",
+   "from": 1289,
+   "to": 1307
+  },
+  {
+   "t": "que",
+   "from": 1307,
+   "to": 1310
+  },
+  {
+   "t": "pueda",
+   "from": 1310,
+   "to": 1318
+  },
+  {
+   "t": "pinchar",
+   "from": 1318,
+   "to": 1355
+  },
+  {
+   "t": "en",
+   "from": 1355,
+   "to": 1359
+  },
+  {
+   "t": "una",
+   "from": 1359,
+   "to": 1363
+  },
+  {
+   "t": "foto",
+   "from": 1363,
+   "to": 1380
+  },
+  {
+   "t": "cambiarla",
+   "from": 1380,
+   "to": 1402
+  },
+  {
+   "t": "poder",
+   "from": 1402,
+   "to": 1406
+  },
+  {
+   "t": "comentar",
+   "from": 1406,
+   "to": 1435
+  },
+  {
+   "t": "y",
+   "from": 1435,
+   "to": 1444
+  },
+  {
+   "t": "obviamente",
+   "from": 1444,
+   "to": 1462
+  },
+  {
+   "t": "poder",
+   "from": 1462,
+   "to": 1479
+  },
+  {
+   "t": "exportarlo",
+   "from": 1479,
+   "to": 1495
+  },
+  {
+   "t": "para",
+   "from": 1495,
+   "to": 1500
+  },
+  {
+   "t": "mandárselo",
+   "from": 1500,
+   "to": 1513
+  },
+  {
+   "t": "al",
+   "from": 1513,
+   "to": 1517
+  },
+  {
+   "t": "laboratorio",
+   "from": 1517,
+   "to": 1535
+  },
+  {
+   "t": "ya",
+   "from": 1535,
+   "to": 1541
+  },
+  {
+   "t": "disponible",
+   "from": 1541,
+   "to": 1557
+  },
+  {
+   "t": "en",
+   "from": 1557,
+   "to": 1561
+  },
+  {
+   "t": "halora",
+   "from": 1561,
+   "to": 1569
+  },
+  {
+   "t": "el",
+   "from": 1569,
+   "to": 1578
+  },
+  {
+   "t": "maquetador",
+   "from": 1578,
+   "to": 1593
+  },
+  {
+   "t": "de",
+   "from": 1593,
+   "to": 1597
+  },
+  {
+   "t": "mis",
+   "from": 1597,
+   "to": 1602
+  },
+  {
+   "t": "sueños",
+   "from": 1602,
+   "to": 1619
+  }
+ ],
+ "phrases": [
+  {
+   "from": 2,
+   "to": 116,
+   "entry": "type",
+   "lines": [
+    {
+     "text": "10 años haciendo",
+     "at": 2
+    },
+    {
+     "text": "_*álbumes*_",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "from": 147,
+   "to": 225,
+   "lines": [
+    {
+     "text": "*3 programas*",
+     "at": 147
+    },
+    {
+     "text": "_diferentes_",
+     "at": 147
+    }
+   ]
+  },
+  {
+   "from": 282,
+   "to": 325,
+   "lines": [
+    {
+     "text": "siempre *faltaba*",
+     "at": 282
+    },
+    {
+     "text": "_algo_",
+     "at": 282
+    }
+   ]
+  },
+  {
+   "from": 346,
+   "to": 542,
+   "lines": [
+    {
+     "text": "más *opciones*",
+     "at": 346
+    },
+    {
+     "text": "*compartirlo* mejor",
+     "at": 417
+    },
+    {
+     "text": "_gestionar *cambios*_",
+     "at": 489
+    }
+   ],
+   "size": 78
+  },
+  {
+   "from": 553,
+   "to": 647,
+   "lines": [
+    {
+     "text": "ninguno lo",
+     "at": 553
+    },
+    {
+     "text": "_tenía *todo*_",
+     "at": 553
+    }
+   ]
+  },
+  {
+   "from": 696,
+   "to": 771,
+   "lines": [
+    {
+     "text": "así que creamos",
+     "at": 696
+    },
+    {
+     "text": "_el *nuestro*_",
+     "at": 696
+    }
+   ]
+  },
+  {
+   "from": 1556,
+   "to": 1619,
+   "lines": [
+    {
+     "text": "el maquetador",
+     "at": 1556
+    },
+    {
+     "text": "de mis _*sueños*_",
+     "at": 1556
+    }
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "from": 856,
+   "to": 946,
+   "file": "importar.mp4"
+  },
+  {
+   "from": 946,
+   "to": 994,
+   "file": "clientes.mp4"
+  },
+  {
+   "from": 994,
+   "to": 1167,
+   "file": "editor.mp4"
+  },
+  {
+   "from": 1167,
+   "to": 1435,
+   "file": "revision.mp4"
+  },
+  {
+   "from": 1435,
+   "to": 1535,
+   "file": "exportar.mp4"
+  }
+ ]
+}

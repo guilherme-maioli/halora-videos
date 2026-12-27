@@ -1,0 +1,53 @@
+<!-- duration: 9.4 -->
+<!-- photos: maquetador -->
+<style>
+.pg { position: absolute; top: 0; width: 390px; height: 390px; background: #fff; overflow: hidden; }
+.lf { position: absolute; left: 390px; top: 0; width: 390px; height: 390px; transform-style: preserve-3d; transform-origin: 0 50%; }
+.lf > .pg { left: 0; backface-visibility: hidden; } .lf > .bk { transform: rotateY(180deg); }
+</style>
+<div id="rv-mail" class="abs" style="inset:0;background:#ebe5de">
+  <div id="rv-letter" class="abs" style="left:120px;top:48px;width:700px;height:494px;background:#fff;border-radius:20px;box-shadow:0 16px 40px rgba(60,40,20,.16);overflow:hidden">
+    <div class="photo ph-s4b" style="background-position:50% 48%;left:0;top:0;width:700px;height:214px"></div>
+    <h2 class="abs serif" style="left:0;right:0;top:240px;text-align:center;font-size:40px">Hola, Lucía</h2>
+    <p class="abs muted" style="left:0;right:0;top:304px;text-align:center;font-size:27px">Vuestro álbum está listo para revisar.</p>
+    <div id="rv-open" class="abs btn" style="left:215px;top:380px;width:270px;height:72px;font-size:27px">Ver mi álbum</div>
+  </div>
+</div>
+<div id="rv-book" class="abs" style="inset:0;background:#f7f5f3">
+  <b class="abs serif" style="left:80px;top:28px;font-size:30px">Los primeros días de Leo</b>
+  <span class="abs muted" style="right:80px;top:33px;font-size:23px;width:190px;height:30px"><span id="rv-n1" class="abs" style="right:0;white-space:nowrap">Pliego 1 de 12</span><span id="rv-n2" class="abs" style="right:0;white-space:nowrap">Pliego 2 de 12</span><span id="rv-n3" class="abs" style="right:0;white-space:nowrap">Pliego 3 de 12</span></span>
+  <div class="abs" style="left:80px;top:92px;width:780px;height:390px;perspective:2200px;box-shadow:0 18px 40px rgba(60,40,20,.22)">
+    <div class="pg" style="left:0"><i class="photo ph-s1a" style="inset:22px"></i></div>
+    <div class="pg" style="left:390px"><i class="photo ph-s3b" style="left:22px;top:22px;width:346px;height:168px"></i><i id="rv-old" class="photo ph-s3old" style="left:22px;top:200px;width:346px;height:168px"></i><i id="rv-new" class="photo ph-s3new" style="left:22px;top:200px;width:346px;height:168px"></i></div>
+    <div id="rv-f2" class="lf"><div class="pg"><i class="photo ph-s2b" style="left:22px;top:22px;width:346px;height:168px"></i><i class="photo ph-s2c" style="left:22px;top:200px;width:346px;height:168px"></i></div><div class="pg bk"><i class="photo ph-s3a" style="inset:0"></i></div></div>
+    <div id="rv-f1" class="lf"><div class="pg"><i class="photo ph-s1b" style="left:22px;top:22px;width:346px;height:168px"></i><i class="photo ph-s1c" style="left:22px;top:200px;width:346px;height:168px"></i></div><div class="pg bk"><i class="photo ph-s2a" style="inset:22px"></i></div></div>
+    <div class="abs" style="left:374px;top:0;width:32px;height:390px;background:linear-gradient(90deg,rgba(40,28,18,0),rgba(40,28,18,.2),rgba(40,28,18,0))"></div>
+    <div id="rv-ring" class="abs" style="left:408px;top:218px;width:354px;height:176px;margin-top:-22px;border:5px solid #8a6d50;border-radius:4px"></div>
+  </div>
+  <div id="rv-pop" class="abs line" style="left:520px;top:424px;width:316px;height:66px;background:#fff;box-shadow:0 12px 30px rgba(60,40,20,.25);font-weight:500"><span id="rv-c1" class="abs" style="left:6px;top:6px;width:146px;height:50px;border-radius:7px;text-align:center;padding-top:9px">Cambiar</span><span id="rv-c2" class="abs" style="left:156px;top:6px;width:150px;height:50px;border-radius:7px;text-align:center;padding-top:9px">Comentar</span></div>
+  <div id="rv-note" class="abs line" style="left:80px;top:496px;width:780px;height:72px;background:#fff"><span id="rv-ph" class="abs muted" style="left:22px;top:18px">Comentario para esta foto</span><span id="rv-tx" class="abs" style="left:22px;top:18px;white-space:nowrap;overflow:hidden;height:36px">¡Esta nos encanta!</span><span id="rv-save" class="abs btn" style="right:8px;top:7px;width:176px;height:54px;font-size:22px">Guardar nota</span></div>
+  <div id="rv-hint" class="abs muted" style="left:0;right:0;top:512px;text-align:center;font-size:24px">Toca una foto para cambiarla o dejar un comentario.</div>
+</div>
+<script>
+place(760, 520);
+tl.fromTo("#rv-letter", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 0.15);
+move(500, 460, 1.85, 0.6); click(2.0, "#rv-open");
+tl.fromTo("#rv-book", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 2.2);
+tl.fromTo("#rv-letter", { opacity: 1 }, { opacity: 0, duration: 0.01, immediateRender: false }, 2.46);
+move(800, 300, 3.1, 0.6);
+const flip = (t, at, a, b) => { tl.fromTo(t, { rotationY: 0 }, { rotationY: -180, duration: 0.75, ease: "power2.inOut" }, at); tl.set(t, { zIndex: b }, at + 0.375); };
+tl.set("#rv-f1", { zIndex: 3 }, 0); tl.set("#rv-f2", { zIndex: 2 }, 0);
+flip("#rv-f1", 3.25, 3, 1); flip("#rv-f2", 4.15, 2, 4);
+tl.fromTo("#rv-n1", { opacity: 1 }, { opacity: 0, duration: 0.01 }, 3.65); tl.fromTo("#rv-n2", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 3.65);
+tl.fromTo("#rv-n2", { opacity: 1 }, { opacity: 0, duration: 0.01, immediateRender: false }, 4.55); tl.fromTo("#rv-n3", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 4.55);
+move(650, 390, 5.55, 0.5); click(5.65);
+tl.fromTo("#rv-ring", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 5.72); show("#rv-pop", 5.76, 0.25, 12);
+move(640, 468, 6.75, 0.45); tl.fromTo("#rv-c1", { backgroundColor: "rgba(238,230,221,0)" }, { backgroundColor: "rgba(238,230,221,1)", duration: 0.1 }, 6.65); click(6.95);
+tl.fromTo("#rv-new", { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power3.out" }, 7.1);
+tl.fromTo("#rv-c1", { backgroundColor: "rgba(238,230,221,1)" }, { backgroundColor: "rgba(238,230,221,0)", duration: 0.1, immediateRender: false }, 7.5);
+move(806, 468, 7.65, 0.3); tl.fromTo("#rv-c2", { backgroundColor: "rgba(238,230,221,0)" }, { backgroundColor: "rgba(238,230,221,1)", duration: 0.1 }, 7.6); click(7.75);
+hide("#rv-hint", 7.82, 0.1); show("#rv-note", 7.86, 0.25, 20);
+tl.fromTo("#rv-ph", { opacity: 1 }, { opacity: 0, duration: 0.01 }, 8.1);
+tl.fromTo("#rv-tx", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.55, ease: "steps(18)" }, 8.1);
+move(838, 545, 8.75, 0.35); click(8.82, "#rv-save");
+</script>

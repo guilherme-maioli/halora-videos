@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>How your Reels are edited</title>
+<style>
+@font-face{font-family:Lora;font-weight:700;src:url(screens/assets/fonts/lora-latin-700-normal.woff2)}
+:root{--ink:#33231a;--brown:#58412f;--soft:#8a7566;--yel:#ffe98a;--line:#e6ddd5;--cut:#e4572e;--blue:#3b6fb5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Poppins,Inter,system-ui,sans-serif}
+header{background:var(--brown);color:#fff}
+header>div,main{max-width:1320px;margin:auto;padding:22px 24px}
+header>div{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between}
+h1{font:700 34px/1.1 Lora,serif;margin:0}h2{font:700 24px/1.2 Lora,serif;margin:36px 0 10px}
+button{font:inherit;color:inherit;border:0;cursor:pointer;min-height:44px;padding:0 18px;border-radius:22px;background:none}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#tabs button{border:1px solid #ffffff66}#tabs [aria-pressed=true]{background:var(--yel);color:var(--ink);border-color:var(--yel)}
+.wait{margin:0;color:var(--soft)}
+#top{display:grid;grid-template-columns:230px 230px minmax(0,1fr);gap:24px}
+figure{margin:0}video{width:100%;aspect-ratio:9/16;background:#222;border-radius:14px;display:block}
+figcaption{margin-bottom:6px;font-weight:600}figcaption span{font-weight:400;color:var(--soft)}
+#sum{font:700 30px/1.2 Lora,serif;margin:0 0 14px}
+#now{display:grid;gap:0;margin:0 0 18px}
+#now div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+#now dt{color:var(--soft)}#now dd{margin:0;font-weight:600;min-height:24px}
+#play{background:var(--brown);color:#fff;font-weight:600}
+#tl{position:relative;cursor:pointer;touch-action:none}
+.row{display:grid;grid-template-columns:130px minmax(0,1fr);align-items:center}
+.row>b{font-weight:600;font-size:14px}
+.bar{position:relative;height:38px;margin:4px 0;background:#f6f2ef;overflow:hidden;border-radius:4px}
+.bar.cut{background:repeating-linear-gradient(135deg,#fbd9cf 0 6px,#f6bfb0 6px 12px)}
+.bar i{position:absolute;top:0;bottom:0;font-style:normal;font-size:13px;line-height:38px;padding:0 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-right:2px solid #fff}
+.seg{background:var(--brown);color:#fff}.phr{background:var(--yel)}.scr{background:var(--blue);color:#fff}
+.word{background:#cdbfb3;padding:0!important;border-right-width:1px!important}
+#links{height:46px;display:block;width:100%}#links path{fill:var(--brown);opacity:.16}#links path.on{opacity:.5}
+#zoom{display:block;width:100%;height:100%}
+.head{position:absolute;top:0;bottom:0;width:2px;background:var(--cut);pointer-events:none}
+.box{position:relative}
+#text{font-size:18px;line-height:1.9;max-width:1000px;margin:0}
+#text span{cursor:pointer;border-radius:4px;padding:2px 1px}#text .gone{color:var(--cut);text-decoration:line-through}
+#text .on{background:var(--yel)}#text .gap{color:var(--cut);font-size:13px;cursor:default;white-space:nowrap}
+.note{color:var(--soft);margin:0 0 12px;max-width:75ch}
+@media(max-width:900px){#top{grid-template-columns:1fr 1fr}#side{grid-column:1/-1}.row{grid-template-columns:1fr}}
+</style></head><body>
+<header><div><h1>How your Reels are edited</h1><div id="tabs"></div></div></header>
+<main>
+<div id="top">
+ <figure><figcaption>Raw clip <span id="rt"></span></figcaption><video id="raw" muted playsinline preload="auto"></video></figure>
+ <figure><figcaption>Reel <span id="ft"></span></figcaption><video id="fin" playsinline preload="auto"></video></figure>
+ <div id="side"><p id="sum"></p>
+ <dl id="now"><div><dt>Word on screen</dt><dd id="nw"></dd></div><div><dt>Camera zoom</dt><dd id="nz"></dd></div><div><dt>Key phrase</dt><dd id="np"></dd></div><div><dt>Halora screen</dt><dd id="ns"></dd></div></dl>
+ <button id="play">Play both</button></div>
+</div>
+<h2>From raw clip to Reel</h2>
+<p class="note">Brown is kept, red stripes are cut. Click anywhere on the bars to jump there.</p>
+<div id="tl">
+ <div class="row"><b>1. Raw clip</b><div class="box" id="b0"><div class="bar cut" id="r0"></div><div class="head" id="h0"></div></div></div>
+ <div class="row"><b></b><svg id="links" viewBox="0 0 1000 46" preserveAspectRatio="none"></svg></div>
+ <div class="row"><b>2. Joined cuts</b><div class="box"><div class="bar" id="r1"></div><div class="head h1"></div></div></div>
+ <div class="row"><b>3. Camera zoom</b><div class="box"><div class="bar"><svg id="zoom" viewBox="0 0 1000 38" preserveAspectRatio="none"></svg></div><div class="head h1"></div></div></div>
+ <div class="row"><b>4. Word captions</b><div class="box"><div class="bar" id="r2"></div><div class="head h1"></div></div></div>
+ <div class="row"><b>5. Key phrases</b><div class="box"><div class="bar" id="r3"></div><div class="head h1"></div></div></div>
+ <div class="row"><b>6. Halora screens</b><div class="box"><div class="bar" id="r4"></div><div class="head h1"></div></div></div>
+</div>
+<h2>What she says</h2>
+<p class="note">Red words were cut from the Reel. Small red times are pauses that were removed. Click a word to hear it.</p>
+<p id="text"></p>
+<h2>Waiting to be edited</h2><p class="wait" id="wait"></p>
+</main>
+<script>
+const DATA=/*DATA*/null;
+const $=i=>document.getElementById(i),F=30,raw=$('raw'),fin=$('fin');let d,cur=[];
+const el=(p,c,t)=>{const e=document.createElement(p.tagName==='P'?'span':'i');e.className=c;e.textContent=t||'';e.title=t||'';p.append(e);return e};
+const clean=s=>s.replace(/[*_]/g,''),sec=s=>s.toFixed(1)+' s';
+const put=(e,a,n,tot)=>{e.style.left=a/tot*100+'%';e.style.width=n/tot*100+'%'};
+const segAt=f=>d.segments.find(s=>f>=s.at&&f<s.at+s.len)||d.segments.at(-1);
+const toSrc=f=>{const s=segAt(f);return(s.src+Math.min(f-s.at,s.len-1))/F};
+const toOut=t=>{const f=t*F;for(const s of d.segments){if(f<s.src)return s.at;if(f<s.src+s.len)return s.at+f-s.src}return d.frames-1};
+const zoomAt=f=>{const s=segAt(f),p=(f-s.at)/s.len,z=s.zoom[0]+(s.zoom[1]-s.zoom[0])*p,u=s.punch;return u&&f>=u.at&&f<u.at+u.len?Math.max(z,u.scale):z};
+function load(n){
+ fin.pause();raw.pause();d=DATA.videos[n];
+ [...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n));
+ raw.src=d.raw;fin.src=d.final;
+ for(const i of['r0','r1','r2','r3','r4','text','links','zoom'])$(i).replaceChildren();
+ const R=d.duration*F,N=d.frames;
+ $('rt').textContent=sec(d.duration);$('ft').textContent=sec(N/F);
+ $('sum').textContent=`${sec(d.duration-N/F)} cut. ${d.segments.length} pieces joined, with ${d.phrases.length} key phrases and ${d.screens.length} Halora screen${d.screens.length===1?'':'s'}.`;
+ let zp='M0 38';
+ d.segments.forEach((s,i)=>{
+  put(el($('r0'),'seg',i+1+''),s.src,s.len,R);put(el($('r1'),'seg',i+1+''),s.at,s.len,N);
+  const a=s.src/R*1000,b=(s.src+s.len)/R*1000,c=s.at/N*1000,e=(s.at+s.len)/N*1000,p=document.createElementNS('http://www.w3.org/2000/svg','path');
+  p.setAttribute('d',`M${a} 0L${b} 0L${e} 46L${c} 46Z`);$('links').append(p)});
+ for(let f=0;f<N;f+=2)zp+=`L${f/N*1000} ${36-(zoomAt(f)-1)*180}`;
+ const z=document.createElementNS('http://www.w3.org/2000/svg','path');z.setAttribute('d',zp+'L1000 38Z');z.setAttribute('fill','#8a7566');$('zoom').append(z);
+ d.captions.forEach(c=>{const e=el($('r2'),'word');e.title=c.t;put(e,c.from,c.to-c.from,N)});
+ d.phrases.forEach(p=>put(el($('r3'),'phr',p.lines.map(l=>clean(l.text)).join(' ')),p.from,p.to-p.from,N));
+ d.screens.forEach(s=>put(el($('r4'),'scr',s.file.replace('.mp4','')),s.from,s.to-s.from,N));
+ const T=$('text');cur=[];let prev=0;
+ const kept=(a,b)=>d.segments.reduce((n,s)=>n+Math.max(0,Math.min(b*F,s.src+s.len)-Math.max(a*F,s.src)),0)/F;
+ d.pauses.forEach(p=>p.lost=p[1]-p[0]-kept(p[0],p[1]));
+ const gaps=d.pauses.filter(p=>p.lost>.15);
+ const gap=g=>{el(T,'gap',`[−${g.lost.toFixed(1)} s]`);T.append(' ')};
+ d.words.forEach(w=>{while(gaps.length&&(gaps[0][0]+gaps[0][1])/2<w.e-.02)gap(gaps.shift());
+  const e=el(T,w.gone?'gone':'',w.t);e.onclick=()=>{seek(toOut(w.s));if(!w.gone)go()};cur.push([w,e]);T.append(' ')});
+ gaps.forEach(gap);draw()}
+function seek(f){fin.currentTime=Math.max(0,Math.min(f,d.frames-1))/F+.001;raw.currentTime=toSrc(f)}
+function go(){fin.play();raw.play()}
+function draw(){
+ if(!d)return;const f=Math.min(fin.currentTime*F,d.frames-1),t=toSrc(f);
+ if(!raw.seeking&&Math.abs(raw.currentTime-t)>.15)raw.currentTime=t;
+ $('h0').style.left=t/d.duration*100+'%';document.querySelectorAll('.h1').forEach(h=>h.style.left=f/d.frames*100+'%');
+ const s=d.segments.indexOf(segAt(f));[...$('links').children].forEach((p,i)=>p.classList.toggle('on',i===s));
+ const at=l=>l.find(x=>f>=x.from&&f<x.to),p=at(d.phrases),h=at(d.screens),w=at(d.captions);
+ $('nw').textContent=w?w.t:'–';$('nz').textContent=Math.round(zoomAt(f)*100)+'%';
+ $('np').textContent=p?p.lines.filter(l=>l.at<=f).map(l=>clean(l.text)).join(' '):'–';$('ns').textContent=h?h.file.replace('.mp4',''):'–';
+ cur.forEach(([w,e])=>e.classList.toggle('on',!w.gone&&t>=w.s&&t<w.e))}
+$('play').onclick=()=>fin.paused?go():fin.pause();
+fin.onplay=()=>{$('play').textContent='Pause'};fin.onpause=()=>{raw.pause();$('play').textContent='Play both'};
+let drag=0;const move=e=>{const row=e.target.closest('.row');if(!row&&!drag)return;const b=$('b0').getBoundingClientRect(),x=Math.max(0,Math.min(1,(e.clientX-b.left)/b.width));
+ seek(drag===1?toOut(x*d.duration):x*d.frames)};
+$('tl').onpointerdown=e=>{if(e.clientX<$('b0').getBoundingClientRect().left)return;drag=e.target.closest('#b0')?1:2;$('tl').setPointerCapture(e.pointerId);move(e)};
+$('tl').onpointermove=e=>{if(drag)move(e)};$('tl').onpointerup=$('tl').onpointercancel=()=>{drag=0};
+DATA.videos.forEach((v,i)=>{const b=document.createElement('button');b.textContent=v.name;b.onclick=()=>load(i);$('tabs').append(b,' ')});
+$('wait').textContent=DATA.waiting.length?DATA.waiting.join(', '):'Nothing. Every clip in raw/ has been edited.';
+(function loop(){draw();requestAnimationFrame(loop)})();load(0);
+</script></body></html>

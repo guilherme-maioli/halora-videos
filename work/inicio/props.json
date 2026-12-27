@@ -1,0 +1,161 @@
+{
+ "frames": 834,
+ "colors": {
+  "caption": "#58412f",
+  "phrase": "#58412f",
+  "background": "#e3dbd3"
+ },
+ "photo": {
+  "from": 0,
+  "to": 84,
+  "file": "fondo.jpg",
+  "origin": "46% 43%"
+ },
+ "window": {
+  "x": 50,
+  "y": 560,
+  "w": 980,
+  "h": 1000
+ },
+ "end": 732,
+ "phrases": [
+  {
+   "from": 3,
+   "to": 82,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    {
+     "text": "tu día empieza",
+     "at": 3
+    },
+    {
+     "text": "_antes de la *foto*_",
+     "at": 3
+    }
+   ],
+   "entry": "type"
+  },
+  {
+   "from": 90,
+   "to": 168,
+   "y": 270,
+   "size": 82,
+   "lines": [
+    {
+     "text": "bienvenido a la nueva",
+     "at": 90
+    },
+    {
+     "text": "_*Home* de Halora_",
+     "at": 90
+    }
+   ]
+  },
+  {
+   "from": 171,
+   "to": 270,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    {
+     "text": "una galería nueva",
+     "at": 171
+    },
+    {
+     "text": "_a un *clic*_",
+     "at": 201
+    }
+   ]
+  },
+  {
+   "from": 273,
+   "to": 372,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    {
+     "text": "tu *semana*",
+     "at": 273
+    },
+    {
+     "text": "_de un vistazo_",
+     "at": 294
+    }
+   ]
+  },
+  {
+   "from": 375,
+   "to": 468,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    {
+     "text": "y los *huecos*",
+     "at": 375
+    },
+    {
+     "text": "_que te quedan_",
+     "at": 396
+    }
+   ]
+  },
+  {
+   "from": 471,
+   "to": 582,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    {
+     "text": "qué está *aprobado*",
+     "at": 471
+    },
+    {
+     "text": "_y qué falta_",
+     "at": 522
+    }
+   ]
+  },
+  {
+   "from": 585,
+   "to": 729,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    {
+     "text": "y lo ordenas",
+     "at": 585
+    },
+    {
+     "text": "_a *tu* manera_",
+     "at": 618
+    }
+   ]
+  },
+  {
+   "from": 738,
+   "to": 834,
+   "y": 780,
+   "size": 104,
+   "lines": [
+    {
+     "text": "¿cómo empieza",
+     "at": 738
+    },
+    {
+     "text": "_*tu* día?_",
+     "at": 738
+    }
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "from": 81,
+   "to": 738,
+   "file": "inicio.mp4"
+  }
+ ],
+ "segments": [],
+ "captions": []
+}

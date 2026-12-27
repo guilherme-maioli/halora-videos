@@ -1,0 +1,235 @@
+{
+ "colors": {
+  "caption": "#58412f",
+  "phrase": "#fff3b0"
+ },
+ "captionFix": {
+  "10": "10",
+  "3": "3"
+ },
+ "segments": [
+  {
+   "from": 0.64,
+   "to": 4.53,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "punch": {
+    "at": 3.24,
+    "scale": 1.14,
+    "len": 1.4
+   }
+  },
+  {
+   "from": 4.91,
+   "to": 8.52,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "from": 9.06,
+   "to": 12.36,
+   "zoom": [
+    1.05,
+    1.1
+   ],
+   "punch": {
+    "at": 11.3,
+    "scale": 1.2,
+    "len": 1.1
+   }
+  },
+  {
+   "from": 14.24,
+   "to": 21.46,
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "from": 23.14,
+   "to": 26.62,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "punch": {
+    "at": 24.96,
+    "scale": 1.16,
+    "len": 1.7
+   }
+  },
+  {
+   "from": 28.06,
+   "to": 34.95,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "punch": {
+    "at": 33.02,
+    "scale": 1.17,
+    "len": 1.2
+   }
+  },
+  {
+   "from": 36.87,
+   "to": 39.96,
+   "zoom": [
+    1.04,
+    1.075
+   ],
+   "lift": true
+  },
+  {
+   "from": 40.51,
+   "to": 42.1,
+   "zoom": [
+    1.04,
+    1.075
+   ],
+   "lift": true
+  },
+  {
+   "from": 42.88,
+   "to": 48.64,
+   "zoom": [
+    1.04,
+    1.075
+   ],
+   "lift": true
+  },
+  {
+   "from": 50.0,
+   "to": 58.93,
+   "zoom": [
+    1.04,
+    1.075
+   ],
+   "lift": true
+  },
+  {
+   "from": 60.05,
+   "to": 63.41,
+   "zoom": [
+    1.04,
+    1.075
+   ],
+   "lift": true
+  },
+  {
+   "from": 65.1,
+   "to": 67.9,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "punch": {
+    "at": 67.0,
+    "scale": 1.14,
+    "len": 2
+   }
+  }
+ ],
+ "phrases": [
+  {
+   "from": 0.7,
+   "to": 4.5,
+   "entry": "type",
+   "lines": [
+    "10 años haciendo",
+    "_*álbumes*_"
+   ]
+  },
+  {
+   "from": 5.9,
+   "to": 8.5,
+   "lines": [
+    "*3 programas*",
+    "_diferentes_"
+   ]
+  },
+  {
+   "from": 10.95,
+   "to": 12.36,
+   "lines": [
+    "siempre *faltaba*",
+    "_algo_"
+   ]
+  },
+  {
+   "from": 14.95,
+   "to": 21.46,
+   "lines": [
+    {
+     "text": "más *opciones*",
+     "at": 14.95
+    },
+    {
+     "text": "*compartirlo* mejor",
+     "at": 17.3
+    },
+    {
+     "text": "_gestionar *cambios*_",
+     "at": 19.7
+    }
+   ],
+   "size": 78
+  },
+  {
+   "from": 23.5,
+   "to": 26.62,
+   "lines": [
+    "ninguno lo",
+    "_tenía *todo*_"
+   ]
+  },
+  {
+   "from": 29.7,
+   "to": 32.2,
+   "lines": [
+    "así que creamos",
+    "_el *nuestro*_"
+   ]
+  },
+  {
+   "from": 65.8,
+   "to": 67.9,
+   "lines": [
+    "el maquetador",
+    "de mis _*sueños*_"
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "from": 36.95,
+   "to": 39.96,
+   "file": "importar.mp4"
+  },
+  {
+   "from": 39.96,
+   "to": 42.1,
+   "file": "clientes.mp4"
+  },
+  {
+   "from": 42.1,
+   "to": 48.64,
+   "file": "editor.mp4"
+  },
+  {
+   "from": 48.64,
+   "to": 58.93,
+   "file": "revision.mp4"
+  },
+  {
+   "from": 58.93,
+   "to": 63.41,
+   "file": "exportar.mp4"
+  }
+ ]
+}

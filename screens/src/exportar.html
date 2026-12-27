@@ -1,0 +1,33 @@
+<!-- duration: 3.6 -->
+<!-- photos: maquetador -->
+<div id="ex-a" class="abs" style="inset:0">
+  <h2 class="abs serif" style="left:40px;top:28px;font-size:36px">Exportar álbum</h2>
+  <p class="abs muted" style="left:40px;top:82px">Prepara los archivos para enviarlos al laboratorio.</p>
+  <span class="abs label" style="left:40px;top:142px;font-size:23px">2 · Formato</span>
+  <div id="ex-j" class="abs line" style="left:40px;top:186px;width:422px;height:200px;background:#fff"><b class="abs serif" style="left:26px;top:24px;font-size:30px">JPG (ZIP)</b><p class="abs muted" style="left:26px;top:78px;width:360px;line-height:1.35">Un archivo por pliego. El más pedido por los laboratorios.</p></div>
+  <div class="abs line" style="left:478px;top:186px;width:422px;height:200px;background:#fff"><b class="abs serif" style="left:26px;top:24px;font-size:30px">PDF</b><p class="abs muted" style="left:26px;top:78px;width:360px;line-height:1.35">Un único documento con todos los pliegos.</p></div>
+  <span class="abs muted" style="left:40px;top:474px">12 pliegos · JPG</span>
+  <div id="ex-go" class="abs btn" style="right:40px;top:450px;width:260px;height:76px;font-size:27px">Exportar JPG</div>
+</div>
+<div id="ex-b" class="abs" style="inset:0;background:#f7f5f3">
+  <h2 id="ex-t1" class="abs serif" style="left:0;right:0;top:320px;text-align:center;font-size:36px">Exportando tu álbum en JPG</h2>
+  <h2 id="ex-t2" class="abs serif" style="left:0;right:0;top:320px;text-align:center;font-size:40px">Tu exportación está lista</h2>
+  <div id="ex-tr" class="abs" style="left:220px;top:400px;width:500px;height:14px;border-radius:7px;background:#e6ded5"></div>
+  <div id="ex-pr" class="abs" style="left:220px;top:400px;width:500px;height:14px;border-radius:7px;background:#b5987a;transform-origin:0 50%"></div>
+  <div id="ex-dl" class="abs btn" style="left:330px;top:400px;width:280px;height:76px;font-size:27px">Descargar JPG</div>
+  <div id="ex-s1" class="abs" style="left:280px;top:84px;width:380px;height:190px;background:#fff;box-shadow:0 12px 30px rgba(60,40,20,.2)"><i class="photo ph-s2a" style="left:10px;top:10px;width:176px;height:170px"></i><i class="photo ph-s2b" style="left:194px;top:10px;width:176px;height:170px"></i></div>
+  <div id="ex-s2" class="abs" style="left:280px;top:84px;width:380px;height:190px;background:#fff;box-shadow:0 12px 30px rgba(60,40,20,.2)"><i class="photo ph-s3b" style="left:0;top:0;width:380px;height:190px"></i></div>
+  <div id="ex-s3" class="abs" style="left:280px;top:84px;width:380px;height:190px;background:#fff;box-shadow:0 12px 30px rgba(60,40,20,.2)"><i class="photo ph-s1a" style="left:10px;top:10px;width:176px;height:170px"></i><i class="photo ph-s1b" style="left:194px;top:10px;width:176px;height:81px"></i><i class="photo ph-s1c" style="left:194px;top:99px;width:176px;height:81px"></i></div>
+</div>
+<script>
+place(520, 520);
+move(400, 340, 0.6, 0.45); click(0.66, "#ex-j");
+tl.fromTo("#ex-j", { borderColor: "rgba(153,128,102,.4)", backgroundColor: "#ffffff" }, { borderColor: "#8a6d50", backgroundColor: "#f3ece4", duration: 0.12 }, 0.7);
+move(856, 500, 1.35, 0.5); click(1.45, "#ex-go");
+tl.fromTo("#ex-b", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 1.6);
+tl.fromTo("#ex-s1", { rotation: 0, x: 0 }, { rotation: -7, x: -70, duration: 0.5, ease: "power3.out" }, 1.75);
+tl.fromTo("#ex-s2", { rotation: 0, x: 0 }, { rotation: 7, x: 70, duration: 0.5, ease: "power3.out" }, 1.75);
+tl.fromTo("#ex-pr", { scaleX: 0.04 }, { scaleX: 1, duration: 0.75, ease: "power1.inOut" }, 1.7);
+hide(["#ex-t1", "#ex-pr", "#ex-tr"], 2.5, 0.12);
+show("#ex-t2", 2.58, 0.25); show("#ex-dl", 2.62, 0.25);
+</script>
