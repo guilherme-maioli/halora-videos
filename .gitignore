@@ -24,6 +24,11 @@ node_modules/
 __pycache__/
 .hyperframes/
 renders/
+screens/compositions/
+screens/index.html
+screens/tall/compositions/
+screens/tall/index.html
+screens/tall/assets/
 /process.html
 work/editor.log
 work/*/draft-edit.json

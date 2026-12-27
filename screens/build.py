@@ -8,7 +8,8 @@ R = Path(__file__).resolve().parent; W, H = 940, 590
 if sys.argv[1:] == ["tall"]:
     W, H = 980, 1000; shutil.copytree(R / "assets", R / "tall/assets", dirs_exist_ok=True)
     for f in ("hyperframes.json", "package.json", "meta.json"): shutil.copy(R / f, R / "tall" / f)
-    R = R / "tall"; (R / "compositions").mkdir(exist_ok=True)
+    R = R / "tall"
+(R / "compositions").mkdir(exist_ok=True)
 css = (R / "assets/halora.css").read_text()
 CURSOR = '<svg id="{n}-cur" class="cursor" viewBox="0 0 24 24"><path d="M5 2l14 13-6.4.6 3.6 6.6-3 1.5-3.5-6.7L5 21z" fill="#111" stroke="#fff" stroke-width="1.5"/></svg>'
 HELP = '''const tl = gsap.timeline({ paused: true });
@@ -22,7 +23,10 @@ const hide = (t, at, d = 0.2) => tl.fromTo(t, { opacity: 1 }, { opacity: 0, dura
 hosts, at = "", 0.0
 for f in sorted((R / "src").glob("*.html")):
     n = f.stem; s = f.read_text(); dur = float(re.search(r"<!-- duration: ([\d.]+)", s)[1])
-    photos = re.search(r"<!-- photos: (\S+)", s); pcss = (R / "assets/demo" / photos[1] / "photos.css").read_text() if photos else ""
+    photos = re.search(r"<!-- photos: (\S+)", s)
+    if photos and not (R / "assets/demo" / photos[1] / "photos.css").exists():   # client photos are not on GitHub
+        print(f"skipped {n}: its photos (screens/assets/demo/{photos[1]}/) are not on this computer"); continue
+    pcss = (R / "assets/demo" / photos[1] / "photos.css").read_text() if photos else ""
     body, js = s.split("<script>"); js = js.replace("</script>", "")
     (R / f"compositions/{n}.html").write_text(f'''<template>
 <style>{css}{pcss}</style>
