@@ -7,7 +7,8 @@ alone. The work is done by asking Claude Code in this folder.
 
 Linux, macOS, or Windows with WSL.
 
-1. `git clone git@github.com:guilherme-maioli/halora-videos.git && cd halora-videos`
+1. Install the [GitHub CLI](https://cli.github.com), then run `gh auth login` and choose GitHub.com, **HTTPS**, and "yes" to
+   using it for Git. Then: `gh repo clone guilherme-maioli/halora-videos && cd halora-videos`
 2. `scripts/setup.sh`. It says what is missing and how to install it; run it again until it ends with "Ready".
 3. Copy these folders from the other computer (USB disk or a private cloud folder). They are never on GitHub:
    - `raw/`: clips and `example_photos/`. Needed to use real photos and to change Reels that have a presenter.
