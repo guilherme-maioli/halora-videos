@@ -1,6 +1,6 @@
 {
  "kind": "solo",
- "seconds": 27.8,
+ "seconds": 33.6,
  "colors": {
   "caption": "#58412f",
   "phrase": "#58412f",
@@ -18,11 +18,11 @@
   "w": 980,
   "h": 1000
  },
- "end": 24.4,
+ "end": 27.9,
  "screens": [
   {
    "from": 2.7,
-   "to": 24.6,
+   "to": 28.1,
    "file": "inicio.mp4"
   }
  ],
@@ -102,7 +102,7 @@
   },
   {
    "from": 19.5,
-   "to": 24.3,
+   "to": 23.0,
    "y": 270,
    "size": 88,
    "lines": [
@@ -114,13 +114,36 @@
    ]
   },
   {
-   "from": 24.6,
+   "from": 23.1,
    "to": 27.8,
+   "y": 270,
+   "size": 88,
+   "lines": [
+    "elige entre",
+    {
+     "text": "_*40* widgets_",
+     "at": 23.7
+    }
+   ]
+  },
+  {
+   "from": 28.1,
+   "to": 30.5,
    "y": 780,
    "size": 104,
    "lines": [
     "¿cómo empieza",
     "_*tu* día?_"
+   ]
+  },
+  {
+   "from": 30.6,
+   "to": 33.6,
+   "y": 780,
+   "size": 100,
+   "lines": [
+    "ya disponible",
+    "_en *Halora*_"
    ]
   }
  ]

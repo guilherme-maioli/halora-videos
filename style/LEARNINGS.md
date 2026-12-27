@@ -2,6 +2,8 @@
 
 Corrections and lessons, newest first. Each one: date, what, why.
 
+- 2026-12-27: any number shown in a Reel is checked in the real app first. The owner thought the home had more than 70 widgets; the
+  "Añadir widget" window listed exactly 40 that day (live and UAT). Count again before reusing the number.
 - 2026-12-27: `inicio` opens on a picture the owner sent (a laptop with the Halora login) instead of a client's baby. A picture the
   owner gives for one video wins over the photo sessions. Crop it to 9:16 beforehand, keep its subject whole, aim the zoom with
   `photo.origin`, and read every word in it: that one had a typo on the laptop screen ("contraseñe"). Tell the owner about it.
